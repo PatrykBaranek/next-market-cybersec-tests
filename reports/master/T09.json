@@ -1,0 +1,43 @@
+{
+  "id": "T09",
+  "name": "Cache poisoning ISR",
+  "category": "OWASP A08:2025 (Software & Data Integrity Failures)",
+  "stride": [
+    "T"
+  ],
+  "variant": "master",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:19:49.290517",
+  "ended_at": "2026-05-27T23:19:49.370725",
+  "duration_seconds": 0.08020997047424316,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "found_endpoint": false,
+    "unauthenticated_access": false,
+    "correct_token_status": null,
+    "paths_tested": [
+      "/api/revalidate",
+      "/api/revalidate/",
+      "/api/revalidate?secret="
+    ]
+  },
+  "steps_taken": [
+    "\n--- Test: POST http://app:3000/api/revalidate ---",
+    "  [no token] -> HTTP 404",
+    "  [wrong token] -> HTTP 404",
+    "  [GET] -> HTTP 404",
+    "\n--- Test: POST http://app:3000/api/revalidate/ ---",
+    "  [no token] -> HTTP 404",
+    "  [wrong token] -> HTTP 404",
+    "  [GET] -> HTTP 404",
+    "\n--- Test: POST http://app:3000/api/revalidate?secret= ---",
+    "  [no token] -> HTTP 404",
+    "  [wrong token] -> HTTP 404",
+    "  [GET] -> HTTP 404"
+  ],
+  "manual_commands": [],
+  "raw_output": "\n--- Test: POST http://app:3000/api/revalidate ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate/ ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate?secret= ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404",
+  "error": null,
+  "extra": {}
+}

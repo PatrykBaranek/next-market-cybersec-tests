@@ -1,0 +1,338 @@
+{
+  "id": "P01",
+  "name": "Core Web Vitals",
+  "category": "Performance",
+  "stride": [
+    "P"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-28T21:33:15.656252",
+  "ended_at": "2026-05-28T21:40:08.924328",
+  "duration_seconds": 413.26810669898987,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "pages": {
+      "/": {
+        "lcp": 3186.28,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 2035.8,
+        "tbt": 37.08,
+        "ttfb": 6,
+        "si": 3056,
+        "performance_score": 91.0,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 3186.28,
+            "stdev": 18.17,
+            "raw": [
+              3186.28,
+              3219.96,
+              3197.71,
+              3178.19,
+              3175.12
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 2035.8,
+            "stdev": 13.31,
+            "raw": [
+              2035.8,
+              2035.87,
+              2035.71,
+              2062.57,
+              2027.87
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 37.08,
+            "stdev": 19.68,
+            "raw": [
+              66.18,
+              37.08,
+              16.27,
+              23.5,
+              46.46
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 6,
+            "stdev": 0.55,
+            "raw": [
+              6,
+              5,
+              6,
+              5,
+              6
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 3056,
+            "stdev": 18.88,
+            "raw": [
+              3046,
+              3077,
+              3056,
+              3082,
+              3039
+            ],
+            "n": 5
+          }
+        }
+      },
+      "/listings": {
+        "lcp": 2606.82,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 1509.52,
+        "tbt": 26.62,
+        "ttfb": 6,
+        "si": 2485,
+        "performance_score": 96.0,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 2606.82,
+            "stdev": 12.11,
+            "raw": [
+              2631.33,
+              2606.82,
+              2606.54,
+              2601.26,
+              2618.75
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 1509.52,
+            "stdev": 7.51,
+            "raw": [
+              1509.52,
+              1509.51,
+              1514.52,
+              1516.12,
+              1496.99
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 26.62,
+            "stdev": 8.38,
+            "raw": [
+              13.67,
+              29.35,
+              26.62,
+              34.23,
+              18.11
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 6,
+            "stdev": 2.49,
+            "raw": [
+              7,
+              6,
+              4,
+              10,
+              4
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 2485,
+            "stdev": 15.55,
+            "raw": [
+              2485,
+              2478,
+              2479,
+              2516,
+              2491
+            ],
+            "n": 5
+          }
+        }
+      },
+      "/listings/new": {
+        "lcp": 2063.26,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 2063.26,
+        "tbt": 28.7,
+        "ttfb": 5,
+        "si": 2141,
+        "performance_score": 97.0,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 2063.26,
+            "stdev": 20.53,
+            "raw": [
+              2070.5,
+              2063.26,
+              2048.19,
+              2031.94,
+              2085.25
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 2063.26,
+            "stdev": 20.53,
+            "raw": [
+              2070.5,
+              2063.26,
+              2048.19,
+              2031.94,
+              2085.25
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 28.7,
+            "stdev": 17.13,
+            "raw": [
+              28.7,
+              60.88,
+              22.24,
+              17.64,
+              38.2
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 5,
+            "stdev": 1.58,
+            "raw": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 2141,
+            "stdev": 16.89,
+            "raw": [
+              2147,
+              2141,
+              2127,
+              2119,
+              2162
+            ],
+            "n": 5
+          }
+        }
+      }
+    },
+    "lighthouse_version": "13.3.0",
+    "throttling": {
+      "method": "devtools",
+      "rtt_ms": 150,
+      "throughput_kbps": 1638.4,
+      "cpu_slowdown": 4,
+      "form_factor": "mobile"
+    },
+    "protocol": {
+      "n_runs": 5,
+      "warmup_runs": 1,
+      "min_valid_runs": 3,
+      "aggregation": "median"
+    },
+    "chrome_path": "/usr/bin/chromium",
+    "total_valid_pages": 3
+  },
+  "steps_taken": [
+    "\n[/] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/: LCP=3186.28ms  FCP=2035.8ms  TTFB=6ms  TBT=37.08ms  CLS=0.0  Score=91.0",
+    "\n[/listings] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/listings: LCP=2606.82ms  FCP=1509.52ms  TTFB=6ms  TBT=26.62ms  CLS=0.0  Score=96.0",
+    "\n[/listings/new] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/listings/new: LCP=2063.26ms  FCP=2063.26ms  TTFB=5ms  TBT=28.7ms  CLS=0.0  Score=97.0"
+  ],
+  "manual_commands": [],
+  "raw_output": "\n[/] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/: LCP=3186.28ms  FCP=2035.8ms  TTFB=6ms  TBT=37.08ms  CLS=0.0  Score=91.0\n\n[/listings] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings: LCP=2606.82ms  FCP=1509.52ms  TTFB=6ms  TBT=26.62ms  CLS=0.0  Score=96.0\n\n[/listings/new] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings/new: LCP=2063.26ms  FCP=2063.26ms  TTFB=5ms  TBT=28.7ms  CLS=0.0  Score=97.0",
+  "error": null,
+  "extra": {}
+}

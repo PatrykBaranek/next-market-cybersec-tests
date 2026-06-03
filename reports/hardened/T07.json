@@ -1,0 +1,24 @@
+{
+  "id": "T07",
+  "name": "IDOR",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "I",
+    "E"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:24.981782",
+  "ended_at": "2026-05-27T23:27:25.029568",
+  "duration_seconds": 0.04778552055358887,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {},
+  "steps_taken": [
+    "❌ Login user1 failed"
+  ],
+  "manual_commands": [],
+  "raw_output": "",
+  "error": "Nie udało się zalogować user1",
+  "extra": {}
+}

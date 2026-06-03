@@ -1,0 +1,68 @@
+{
+  "id": "T10",
+  "name": "Brak security headers",
+  "category": "OWASP A02:2025 (Security Misconfiguration)",
+  "stride": [
+    "T",
+    "I"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:25.157348",
+  "ended_at": "2026-05-27T23:27:25.163865",
+  "duration_seconds": 0.006518363952636719,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "score": 80,
+    "grade": "A",
+    "headers": {
+      "Content-Security-Policy": {
+        "present": true,
+        "value": "default-src 'self'; script-src 'self' 'nonce-o6okQfyjW4pelNJ6ebAwwQ==' 'strict-dynamic'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://picsum.photos https://*.picsum.photos; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      },
+      "Strict-Transport-Security": {
+        "present": true,
+        "value": "max-age=63072000; includeSubDomains; preload"
+      },
+      "X-Frame-Options": {
+        "present": true,
+        "value": "DENY"
+      },
+      "X-Content-Type-Options": {
+        "present": true,
+        "value": "nosniff"
+      },
+      "Referrer-Policy": {
+        "present": true,
+        "value": "strict-origin-when-cross-origin"
+      },
+      "Permissions-Policy": {
+        "present": true,
+        "value": "camera=(), microphone=(), geolocation=()"
+      },
+      "Cross-Origin-Opener-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Cross-Origin-Embedder-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Cross-Origin-Resource-Policy": {
+        "present": false,
+        "value": null
+      }
+    }
+  },
+  "steps_taken": [
+    "Score: 80/100, Grade: A",
+    "Present: 6/9",
+    "Missing: Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy",
+    "  ⚠ Brakujące: Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy"
+  ],
+  "manual_commands": [],
+  "raw_output": "Score: 80/100, Grade: A\n\n{\n  \"Content-Security-Policy\": {\n    \"present\": true,\n    \"value\": \"default-src 'self'; script-src 'self' 'nonce-o6okQfyjW4pelNJ6ebAwwQ==' 'strict-dynamic'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://picsum.photos https://*.picsum.photos; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'\"\n  },\n  \"Strict-Transport-Security\": {\n    \"present\": true,\n    \"value\": \"max-age=63072000; includeSubDomains; preload\"\n  },\n  \"X-Frame-Options\": {\n    \"present\": true,\n    \"value\": \"DENY\"\n  },\n  \"X-Content-Type-Options\": {\n    \"present\": true,\n    \"value\": \"nosniff\"\n  },\n  \"Referrer-Policy\": {\n    \"present\": true,\n    \"value\": \"strict-origin-when-cross-origin\"\n  },\n  \"Permissions-Policy\": {\n    \"present\": true,\n    \"value\": \"camera=(), microphone=(), geolocation=()\"\n  },\n  \"Cross-Origin-Opener-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Embedder-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Resource-Policy\": {\n    \"present\": false,\n    \"value\": null\n  }\n}",
+  "error": null,
+  "extra": {}
+}

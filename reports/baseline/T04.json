@@ -1,0 +1,25 @@
+{
+  "id": "T04",
+  "name": "CSRF na Server Action",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "S",
+    "T"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:11:53.953775",
+  "ended_at": "2026-05-27T23:11:53.985061",
+  "duration_seconds": 0.03128695487976074,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {},
+  "steps_taken": [
+    "✓ Zalogowano jako user1",
+    "Nie znaleziono Server Action ID — pomijam test"
+  ],
+  "manual_commands": [],
+  "raw_output": "✓ Zalogowano jako user1\nNie znaleziono Server Action ID — pomijam test",
+  "error": "Nie znaleziono Server Action ID",
+  "extra": {}
+}

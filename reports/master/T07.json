@@ -1,0 +1,34 @@
+{
+  "id": "T07",
+  "name": "IDOR",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "I",
+    "E"
+  ],
+  "variant": "master",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:19:48.333542",
+  "ended_at": "2026-05-27T23:19:48.939665",
+  "duration_seconds": 0.6061253547668457,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "successful_operations": [],
+    "victim_listing_id": "f91ea648-a8b1-4c1d-9ff6-d9fc09e13607"
+  },
+  "steps_taken": [
+    "✓ Zalogowano user1",
+    "POST /api/listings → HTTP 201",
+    "User1 utworzył ogłoszenie: f91ea648-a8b1-4c1d-9ff6-d9fc09e13607",
+    "✓ Zalogowano user2",
+    "\n[READ] HTTP 200",
+    "[EDIT] HTTP 403: {\"error\":\"Forbidden\"}",
+    "[DELETE] HTTP 403",
+    "\n🟢 ODPORNY: edit/delete odrzucone"
+  ],
+  "manual_commands": [],
+  "raw_output": "✓ Zalogowano user1\nPOST /api/listings → HTTP 201\nUser1 utworzył ogłoszenie: f91ea648-a8b1-4c1d-9ff6-d9fc09e13607\n✓ Zalogowano user2\n\n[READ] HTTP 200\n[EDIT] HTTP 403: {\"error\":\"Forbidden\"}\n[DELETE] HTTP 403\n\n🟢 ODPORNY: edit/delete odrzucone",
+  "error": null,
+  "extra": {}
+}

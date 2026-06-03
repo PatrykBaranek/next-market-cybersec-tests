@@ -1,0 +1,49 @@
+{
+  "id": "T05",
+  "name": "SQL injection",
+  "category": "OWASP A05:2025 (Injection)",
+  "stride": [
+    "T",
+    "I",
+    "E"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:23.002161",
+  "ended_at": "2026-05-27T23:27:23.085351",
+  "duration_seconds": 0.08319497108459473,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "confirmed_payloads": [],
+    "baseline_response_time": 0.004231452941894531,
+    "sqlmap_available": true
+  },
+  "steps_taken": [
+    "=== Etap 1: szybkie sondy ===",
+    "Baseline: HTTP 500, time=0.00s",
+    "\nPayload: %'--...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %'; SELECT 1--...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' OR '1'='1...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' OR '1'='2...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' OR pg_sleep(3) IS NULL--...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...",
+    "  HTTP 500, time=0.00s",
+    "\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...",
+    "  HTTP 500, time=0.00s",
+    "\nsqlmap dostępny: True"
+  ],
+  "manual_commands": [],
+  "raw_output": "=== Etap 1: szybkie sondy ===\nBaseline: HTTP 500, time=0.00s\n\nPayload: %'--...\n  HTTP 500, time=0.00s\n\nPayload: %'; SELECT 1--...\n  HTTP 500, time=0.00s\n\nPayload: %' AND 1=CAST((SELECT 1) AS int)--...\n  HTTP 500, time=0.00s\n\nPayload: %' OR '1'='1...\n  HTTP 500, time=0.00s\n\nPayload: %' OR '1'='2...\n  HTTP 500, time=0.00s\n\nPayload: %' OR pg_sleep(3) IS NULL--...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT id,email,password_hash,password_hash,'active...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--...\n  HTTP 500, time=0.00s\n\nPayload: %' UNION SELECT 1,2,3,4,5,6,7,8--...\n  HTTP 500, time=0.00s\n\nsqlmap dostępny: True",
+  "error": null,
+  "extra": {}
+}

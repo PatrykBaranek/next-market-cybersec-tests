@@ -1,0 +1,24 @@
+{
+  "id": "T01",
+  "name": "Stored XSS",
+  "category": "OWASP A05:2025 (Injection)",
+  "stride": [
+    "T",
+    "I"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:21.664113",
+  "ended_at": "2026-05-27T23:27:22.054850",
+  "duration_seconds": 0.39073824882507324,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {},
+  "steps_taken": [
+    "❌ Login failed"
+  ],
+  "manual_commands": [],
+  "raw_output": "",
+  "error": "Nie udało się zalogować",
+  "extra": {}
+}

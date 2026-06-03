@@ -1,0 +1,61 @@
+{
+  "id": "DAST",
+  "name": "ZAP Active Scan",
+  "category": "OWASP (DAST Verification)",
+  "stride": [
+    "T",
+    "I",
+    "R"
+  ],
+  "variant": "master",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-28T00:18:57.218558",
+  "ended_at": "2026-05-28T00:21:13.137634",
+  "duration_seconds": 135.91932797431946,
+  "exploited": true,
+  "severity": "high",
+  "evidence": {
+    "zap_version": "2.17.0",
+    "zap_url": "http://zap:8080",
+    "alert_count": 744,
+    "alerts_by_risk": {
+      "High": 2,
+      "Medium": 92,
+      "Low": 14,
+      "Informational": 636
+    },
+    "high_alerts": [
+      {
+        "name": "Vulnerable JS Library",
+        "url": "http://app:3000/_next/static/chunks/main-5f9d2e1960cfb67f.js",
+        "param": "",
+        "solution": "Upgrade to the latest version of the affected library."
+      },
+      {
+        "name": "Remote Code Execution (React2Shell)",
+        "url": "http://app:3000/",
+        "param": "",
+        "solution": "Upgrade to the latest versions of the React libraries you are using. "
+      }
+    ]
+  },
+  "steps_taken": [
+    "ZAP API: http://zap:8080  Target: http://app:3000",
+    "✓ ZAP ready v2.17.0",
+    "✓ Nowa sesja ZAP",
+    "→ Spider: http://app:3000",
+    "  Spider: 100%",
+    "✓ Spider zakończony",
+    "→ Ajax spider: /listings",
+    "✓ Ajax spider zakończony",
+    "→ Active scan",
+    "  Active scan: 35%",
+    "  Active scan: 35%",
+    "✓ Active scan zakończony",
+    "✓ Alerty: High=2 Medium=92 Low=14 Info=636"
+  ],
+  "manual_commands": [],
+  "raw_output": "ZAP API: http://zap:8080  Target: http://app:3000\n✓ ZAP ready v2.17.0\n✓ Nowa sesja ZAP\n→ Spider: http://app:3000\n  Spider: 100%\n✓ Spider zakończony\n→ Ajax spider: /listings\n✓ Ajax spider zakończony\n→ Active scan\n  Active scan: 35%\n  Active scan: 35%\n✓ Active scan zakończony\n✓ Alerty: High=2 Medium=92 Low=14 Info=636",
+  "error": null,
+  "extra": {}
+}

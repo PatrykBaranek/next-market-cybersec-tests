@@ -1,0 +1,95 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nextmarket
+      POSTGRES_USER: nextmarket
+      POSTGRES_PASSWORD: nextmarket
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nextmarket"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks: [harness]
+
+  migrate:
+    build:
+      context: ${APP_REPO}
+      dockerfile: Dockerfile
+      target: builder
+    command: >
+      sh -c "node_modules/.bin/drizzle-kit push --force && node_modules/.bin/tsx src/lib/db/seed.ts"
+    environment:
+      DATABASE_URL: postgres://nextmarket:nextmarket@postgres:5432/nextmarket
+      AUTH_SECRET: harness-test-secret-do-not-use-in-prod-min-32chars
+      NODE_ENV: production
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [harness]
+
+  app:
+    build:
+      context: ${APP_REPO}
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgres://nextmarket:nextmarket@postgres:5432/nextmarket
+      AUTH_SECRET: harness-test-secret-do-not-use-in-prod-min-32chars
+      AUTH_URL: http://app:3000
+      REVALIDATION_SECRET: harness-revalidation-secret
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    networks: [harness]
+
+  zap:
+    image: ghcr.io/zaproxy/zaproxy:stable
+    command:
+      - zap.sh
+      - -daemon
+      - -port
+      - "8080"
+      - -host
+      - "0.0.0.0"
+      - -config
+      - api.disablekey=true
+      - -config
+      - api.addrs.addr.name=.*
+      - -config
+      - api.addrs.addr.regex=true
+    ports:
+      - "8080:8080"
+    networks: [harness]
+
+  orchestrator:
+    build:
+      context: .
+      dockerfile: orchestrator.Dockerfile
+    volumes:
+      - ../src:/orchestrator
+      - ../reports:/reports
+      - ../config:/config
+      - ${APP_REPO}:/app-repo:ro
+    environment:
+      TARGET_URL: http://app:3000
+      ZAP_API: http://zap:8080
+      DATABASE_URL: postgres://nextmarket:nextmarket@postgres:5432/nextmarket
+      SNYK_TOKEN: ${SNYK_TOKEN:-}
+      REVALIDATION_SECRET: harness-revalidation-secret
+      APP_REPO_PATH: /app-repo
+    depends_on:
+      app:
+        condition: service_healthy
+      zap:
+        condition: service_started
+    networks: [harness]
+    working_dir: /orchestrator
+
+networks:
+  harness:
+    driver: bridge

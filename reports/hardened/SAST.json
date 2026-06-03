@@ -1,0 +1,44 @@
+{
+  "id": "SAST",
+  "name": "Semgrep SAST",
+  "category": "SAST (Static Application Security Testing)",
+  "stride": [
+    "T",
+    "I"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-28T00:45:14.935559",
+  "ended_at": "2026-05-28T00:45:19.728364",
+  "duration_seconds": 4.792806625366211,
+  "exploited": true,
+  "severity": "high",
+  "evidence": {
+    "semgrep_version": "1.164.0",
+    "findings_count": 1,
+    "findings_by_severity": {
+      "ERROR": 1,
+      "WARNING": 0,
+      "INFO": 0
+    },
+    "parse_errors": 0,
+    "top_error_findings": [
+      {
+        "rule_id": "generic.secrets.security.detected-generic-secret.detected-generic-secret",
+        "severity": "ERROR",
+        "message": "Generic Secret detected",
+        "path": "/.env.local",
+        "line": 6
+      }
+    ]
+  },
+  "steps_taken": [
+    "Semgrep SAST: /app-repo  Variant: hardened",
+    "Cmd: semgrep scan /app-repo --config r/javascript.lang.security --config r/typescript.lang.security --config r/javascript.framework.nextjs --config r/generic.secrets.security --json --timeout 300 --max-memory 2000 --no-git-ignore --exclude node_modules --exclude .next --exclude *.min.js",
+    "✓ Findings: ERROR=1 WARNING=0 INFO=0  Łącznie=1"
+  ],
+  "manual_commands": [],
+  "raw_output": "Semgrep SAST: /app-repo  Variant: hardened\nCmd: semgrep scan /app-repo --config r/javascript.lang.security --config r/typescript.lang.security --config r/javascript.framework.nextjs --config r/generic.secrets.security --json --timeout 300 --max-memory 2000 --no-git-ignore --exclude node_modules --exclude .next --exclude *.min.js\n✓ Findings: ERROR=1 WARNING=0 INFO=0  Łącznie=1",
+  "error": null,
+  "extra": {}
+}

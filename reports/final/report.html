@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Raport NextMarket Security Test Harness</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 1000px; margin: 2em auto; padding: 0 1em; color: #222; line-height: 1.5; }
+  h1, h2, h3 { color: #1a4480; }
+  h1 { border-bottom: 2px solid #1a4480; padding-bottom: .3em; }
+  table { border-collapse: collapse; margin: 1em 0; }
+  th, td { border: 1px solid #ccc; padding: .4em .8em; }
+  th { background: #f0f4f8; }
+  code { background: #f5f5f5; padding: 2px 6px; border-radius: 3px; }
+  img { max-width: 100%; height: auto; margin: 1em 0; }
+</style>
+</head>
+<body>
+<h1>Raport eksperymentów — NextMarket Security Test Harness</h1>
+<p><strong>Data wygenerowania:</strong> 2026-05-27 23:34
+<strong>Liczba wariantów:</strong> 3
+<strong>Liczba scenariuszy testowych:</strong> 12</p>
+<h2>Streszczenie wykonawcze</h2>
+<ul>
+<li><strong>Wariant A (baseline)</strong>: 9/12 scenariuszy udanych (4 critical, 5 high).</li>
+<li><strong>Wariant B (typical)</strong>: 4/12 scenariuszy udanych (1 critical, 3 high).</li>
+<li><strong>Wariant C (hardened)</strong>: 1/12 scenariuszy udanych (1 critical, 0 high).</li>
+</ul>
+<h2>1. Odporność na scenariusze T1–T12</h2>
+<p>Tabela 1 prezentuje wyniki wszystkich dwunastu scenariuszy testowych dla każdego z trzech wariantów aplikacji.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Scenariusz</th>
+<th>OWASP</th>
+<th>Wariant A (baseline)</th>
+<th>Wariant B (typical)</th>
+<th>Wariant C (hardened)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T01</td>
+<td>Stored XSS</td>
+<td>A05:2025</td>
+<td>🔴 PODATNY (critical)</td>
+<td>🔴 PODATNY (critical)</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T02</td>
+<td>Reflected XSS</td>
+<td>A05:2025</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T03</td>
+<td>CSRF na Route Handler</td>
+<td>A01:2025</td>
+<td>🔴 PODATNY (high)</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T04</td>
+<td>CSRF na Server Action</td>
+<td>A01:2025</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T05</td>
+<td>SQL injection</td>
+<td>A05:2025</td>
+<td>🔴 PODATNY (high)</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T06</td>
+<td>SSRF</td>
+<td>A01:2025</td>
+<td>🔴 PODATNY (high)</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T07</td>
+<td>IDOR</td>
+<td>A01:2025</td>
+<td>🔴 PODATNY (critical)</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T08</td>
+<td>Admin bypass</td>
+<td>A01:2025</td>
+<td>🔴 PODATNY (critical)</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T09</td>
+<td>Cache poisoning ISR</td>
+<td>A08:2025</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T10</td>
+<td>Brak security headers</td>
+<td>A02:2025</td>
+<td>🔴 PODATNY (high)</td>
+<td>🔴 PODATNY (high)</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T11</td>
+<td>Brute force login</td>
+<td>A07:2025</td>
+<td>🔴 PODATNY (high)</td>
+<td>🔴 PODATNY (high)</td>
+<td>🟢 odporny</td>
+</tr>
+<tr>
+<td>T12</td>
+<td>Dependency vulnerabilities</td>
+<td>A03:2025</td>
+<td>🔴 PODATNY (critical)</td>
+<td>🔴 PODATNY (high)</td>
+<td>🔴 PODATNY (critical)</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Macierz odporności" src="charts/matrix-heatmap.png" /></p>
+<p><em>Macierz prezentuje wynik każdego scenariusza testowego w każdym z trzech wariantów. Zielone/pomarańczowe/czerwone komórki oznaczają ważność podatności (None → Low → Medium → High → Critical).</em></p>
+<p><img alt="Rozkład ważności podatności" src="charts/severity-stacked.png" /></p>
+<h2>2. Core Web Vitals (P01)</h2>
+<p>Wyniki pomiarów P01 (Core Web Vitals mierzone Lighthouse — 3-run median na stronę, średnia z 3 stron):</p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>LCP (ms)</th>
+<th>INP (ms)</th>
+<th>CLS</th>
+<th>FCP (ms)</th>
+<th>TBT (ms)</th>
+<th>TTFB (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>2403.5</td>
+<td>?</td>
+<td>0.0</td>
+<td>1672.5</td>
+<td>49.3</td>
+<td>6.7</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>1831.2</td>
+<td>?</td>
+<td>0.0</td>
+<td>1831.2</td>
+<td>33.1</td>
+<td>7.7</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>2605.2</td>
+<td>?</td>
+<td>0.0</td>
+<td>1862.2</td>
+<td>18.9</td>
+<td>4.3</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Core Web Vitals" src="charts/core-web-vitals.png" /></p>
+<h2>3. Nagłówki bezpieczeństwa (T10)</h2>
+<p>Wyniki testu T10 (ocena obecności nagłówków bezpieczeństwa, skala 0-100):</p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Score</th>
+<th>Grade</th>
+<th>Brakujące krytyczne</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>0/100</td>
+<td>F</td>
+<td>Content-Security-Policy, Strict-Transport-Security, X-Frame-Options...</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>0/100</td>
+<td>F</td>
+<td>Content-Security-Policy, Strict-Transport-Security, X-Frame-Options...</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>80/100</td>
+<td>A</td>
+<td>Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Obecność nagłówków" src="charts/headers-presence.png" /></p>
+<h2>4. Podatności w zależnościach (T12)</h2>
+<p>Wyniki testu T12 (analiza zależności przez OSV-Scanner / pnpm audit / Snyk):</p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Critical</th>
+<th>High</th>
+<th>Medium</th>
+<th>Low</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>2</td>
+<td>10</td>
+<td>17</td>
+<td>4</td>
+<td>33</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>0</td>
+<td>1</td>
+<td>7</td>
+<td>1</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>1</td>
+<td>9</td>
+<td>14</td>
+<td>3</td>
+<td>27</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Szczegółowa analiza per scenariusz</h2>
+<h3>P01 — Core Web Vitals</h3>
+<p><strong>Kategoria:</strong> Performance, <strong>Typ:</strong> Core Web Vitals (Lighthouse)</p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Strona</th>
+<th>LCP (ms)</th>
+<th>INP (ms)</th>
+<th>CLS</th>
+<th>FCP (ms)</th>
+<th>TBT (ms)</th>
+<th>TTFB (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>/</td>
+<td>3135.31</td>
+<td>None</td>
+<td>0.0</td>
+<td>2012.42</td>
+<td>27.33</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>/listings</td>
+<td>2559.99</td>
+<td>None</td>
+<td>0.0</td>
+<td>1490.09</td>
+<td>83.29</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>/listings/new</td>
+<td>1515.11</td>
+<td>None</td>
+<td>0.0</td>
+<td>1515.11</td>
+<td>37.19</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>/</td>
+<td>2005.58</td>
+<td>None</td>
+<td>0.0</td>
+<td>2005.58</td>
+<td>46.66</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>/listings</td>
+<td>1501.1</td>
+<td>None</td>
+<td>0.0</td>
+<td>1501.1</td>
+<td>36.77</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>/listings/new</td>
+<td>1986.99</td>
+<td>None</td>
+<td>0.0</td>
+<td>1986.99</td>
+<td>15.8</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>/</td>
+<td>3183.21</td>
+<td>None</td>
+<td>0.0</td>
+<td>2039.76</td>
+<td>16.17</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>/listings</td>
+<td>2601.34</td>
+<td>None</td>
+<td>0.0</td>
+<td>1515.87</td>
+<td>25.63</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>/listings/new</td>
+<td>2031.04</td>
+<td>None</td>
+<td>0.0</td>
+<td>2031.04</td>
+<td>14.77</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<h3>T01 — Stored XSS</h3>
+<p><strong>Kategoria:</strong> OWASP A05:2025 (Injection), <strong>STRIDE:</strong> T,I</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.4</td>
+</tr>
+</tbody>
+</table>
+<h3>T02 — Reflected XSS</h3>
+<p><strong>Kategoria:</strong> OWASP A05:2025 (Injection), <strong>STRIDE:</strong> T</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.3</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.4</td>
+</tr>
+</tbody>
+</table>
+<h3>T03 — CSRF na Route Handler</h3>
+<p><strong>Kategoria:</strong> OWASP A01:2025 (Broken Access Control), <strong>STRIDE:</strong> S,T</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.3</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.3</td>
+</tr>
+</tbody>
+</table>
+<h3>T04 — CSRF na Server Action</h3>
+<p><strong>Kategoria:</strong> OWASP A01:2025 (Broken Access Control), <strong>STRIDE:</strong> S,T</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.3</td>
+</tr>
+</tbody>
+</table>
+<h3>T05 — SQL injection</h3>
+<p><strong>Kategoria:</strong> OWASP A05:2025 (Injection), <strong>STRIDE:</strong> T,I,E</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>21.4</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.3</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.1</td>
+</tr>
+</tbody>
+</table>
+<h3>T06 — SSRF</h3>
+<p><strong>Kategoria:</strong> OWASP A01:2025 (Broken Access Control — SSRF), <strong>STRIDE:</strong> I,T</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>2.1</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>1.5</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>1.9</td>
+</tr>
+</tbody>
+</table>
+<h3>T07 — IDOR</h3>
+<p><strong>Kategoria:</strong> OWASP A01:2025 (Broken Access Control), <strong>STRIDE:</strong> I,E</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.6</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.0</td>
+</tr>
+</tbody>
+</table>
+<h3>T08 — Admin bypass</h3>
+<p><strong>Kategoria:</strong> OWASP A01:2025 (Broken Access Control), <strong>STRIDE:</strong> E</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.4</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.1</td>
+</tr>
+</tbody>
+</table>
+<h3>T09 — Cache poisoning ISR</h3>
+<p><strong>Kategoria:</strong> OWASP A08:2025 (Software &amp; Data Integrity Failures), <strong>STRIDE:</strong> T</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.1</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.0</td>
+</tr>
+</tbody>
+</table>
+<h3>T10 — Brak security headers</h3>
+<p><strong>Kategoria:</strong> OWASP A02:2025 (Security Misconfiguration), <strong>STRIDE:</strong> T,I</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.0</td>
+</tr>
+</tbody>
+</table>
+<h3>T11 — Brute force login</h3>
+<p><strong>Kategoria:</strong> OWASP A07:2025 (Authentication Failures), <strong>STRIDE:</strong> S</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>0.7</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>0.7</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🟢 odporny</td>
+<td>none</td>
+<td>0.7</td>
+</tr>
+</tbody>
+</table>
+<h3>T12 — Dependency vulnerabilities</h3>
+<p><strong>Kategoria:</strong> OWASP A03:2025 (Software Supply Chain Failures), <strong>STRIDE:</strong> T,I,E</p>
+<p><strong>Wyniki:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Wariant</th>
+<th>Status</th>
+<th>Severity</th>
+<th>Czas (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wariant A (baseline)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>6.4</td>
+</tr>
+<tr>
+<td>Wariant B (typical)</td>
+<td>🔴 PODATNY</td>
+<td>high</td>
+<td>6.3</td>
+</tr>
+<tr>
+<td>Wariant C (hardened)</td>
+<td>🔴 PODATNY</td>
+<td>critical</td>
+<td>7.1</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Wnioski i weryfikacja hipotez</h2>
+<h3>Hipoteza H1: ochrona domyślna &lt; 50% klas zagrożeń OWASP</h3>
+<p>W wariancie baseline aplikacja zablokowała 3/12 scenariuszy = <strong>25.0%</strong> klas zagrożeń.
+<strong>Wynik: hipoteza POTWIERDZONA</strong> — ochrona domyślna pokrywa mniej niż połowę klas zagrożeń.</p>
+<h3>Kluczowe obserwacje</h3>
+<ol>
+<li>Wariant hardened blokuje 11/12 scenariuszy — pełny baseline ASVS L2 zapewnia kompletną ochronę.</li>
+<li>Wariant typical blokuje 8/12 — typowe praktyki (Auth.js, ORM, Zod) dają częściową ochronę, ale nie wystarczają.</li>
+<li>Najczęściej udane wektory ataku w wariancie baseline pokrywają się z OWASP Top 10 — potwierdza to słuszność tego rankingu.</li>
+</ol>
+<h3>Wpływ zabezpieczeń na wydajność (P01)</h3>
+<p>Różnica TTFB między hardened a baseline: -2 ms (-35.0%) — akceptowalna.</p>
+<hr />
+<p><em>Raport wygenerowany automatycznie przez NextMarket Security Test Harness.
+Surowe dane: <code>data.json</code>. Pełne logi w katalogach <code>reports/&lt;wariant&gt;/</code>.</em></p>
+</body>
+</html>

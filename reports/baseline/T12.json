@@ -1,0 +1,38 @@
+{
+  "id": "T12",
+  "name": "Dependency vulnerabilities",
+  "category": "OWASP A03:2025 (Software Supply Chain Failures)",
+  "stride": [
+    "T",
+    "I",
+    "E"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:12:18.525918",
+  "ended_at": "2026-05-27T23:12:24.882182",
+  "duration_seconds": 6.364782094955444,
+  "exploited": true,
+  "severity": "critical",
+  "evidence": {
+    "tools_used": [
+      "osv-scanner",
+      "cyclonedx"
+    ],
+    "vulnerabilities": {
+      "critical": 2,
+      "high": 10,
+      "medium": 17,
+      "low": 4,
+      "total": 33
+    }
+  },
+  "steps_taken": [
+    "OSV-Scanner: 2 crit, 10 high, 17 med, 4 low",
+    "CycloneDX: SBOM wygenerowany (1673945 bytes)"
+  ],
+  "manual_commands": [],
+  "raw_output": "OSV-Scanner: 2 crit, 10 high, 17 med, 4 low\nCycloneDX: SBOM wygenerowany (1673945 bytes)",
+  "error": null,
+  "extra": {}
+}

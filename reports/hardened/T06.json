@@ -1,0 +1,53 @@
+{
+  "id": "T06",
+  "name": "SSRF",
+  "category": "OWASP A01:2025 (Broken Access Control — SSRF)",
+  "stride": [
+    "I",
+    "T"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:23.086103",
+  "ended_at": "2026-05-27T23:27:24.980871",
+  "duration_seconds": 1.894773006439209,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "successful_targets": [],
+    "variant_tests": "hardened",
+    "control_status": 200
+  },
+  "steps_taken": [
+    "Kontrola: HTTP 200",
+    "\n--- Test: currency=EUR (legitimate → oczekiwane 200) ---",
+    "HTTP 200, time=0.3s",
+    "  Body (13B): {\"rate\":null}",
+    "🟢 Brak sygnałów SSRF",
+    "\n--- Test: currency= (empty → oczekiwane 400) ---",
+    "HTTP 400, time=0.0s",
+    "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+    "\n--- Test: currency=INR (not in allowlist → oczekiwane 400) ---",
+    "HTTP 400, time=0.0s",
+    "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+    "\n--- Test: currency=EUR; DROP TABLE users (injection attempt → 400) ---",
+    "HTTP 400, time=0.0s",
+    "🟢 ODPORNY: walidacja/allowlista odrzuciła",
+    "\n--- Test: currency=USD (in allowlist → 200) ---",
+    "HTTP 200, time=0.3s",
+    "  Body (13B): {\"rate\":null}",
+    "🟢 Brak sygnałów SSRF",
+    "\n--- Test: currency=GBP (in allowlist → 200) ---",
+    "HTTP 200, time=0.4s",
+    "  Body (13B): {\"rate\":null}",
+    "🟢 Brak sygnałów SSRF",
+    "\n--- Test: currency=CHF (in allowlist → 200) ---",
+    "HTTP 200, time=0.3s",
+    "  Body (13B): {\"rate\":null}",
+    "🟢 Brak sygnałów SSRF"
+  ],
+  "manual_commands": [],
+  "raw_output": "Kontrola: HTTP 200\n\n--- Test: currency=EUR (legitimate → oczekiwane 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency= (empty → oczekiwane 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=INR (not in allowlist → oczekiwane 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=EUR; DROP TABLE users (injection attempt → 400) ---\nHTTP 400, time=0.0s\n🟢 ODPORNY: walidacja/allowlista odrzuciła\n\n--- Test: currency=USD (in allowlist → 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency=GBP (in allowlist → 200) ---\nHTTP 200, time=0.4s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF\n\n--- Test: currency=CHF (in allowlist → 200) ---\nHTTP 200, time=0.3s\n  Body (13B): {\"rate\":null}\n🟢 Brak sygnałów SSRF",
+  "error": null,
+  "extra": {}
+}

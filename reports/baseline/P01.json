@@ -1,0 +1,338 @@
+{
+  "id": "P01",
+  "name": "Core Web Vitals",
+  "category": "Performance",
+  "stride": [
+    "P"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-28T21:18:42.855859",
+  "ended_at": "2026-05-28T21:25:29.171639",
+  "duration_seconds": 406.31578040122986,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "pages": {
+      "/": {
+        "lcp": 3197.93,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 1998.28,
+        "tbt": 42.7,
+        "ttfb": 9,
+        "si": 3044,
+        "performance_score": 91.0,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 3197.93,
+            "stdev": 12.58,
+            "raw": [
+              3184.44,
+              3197.93,
+              3198.07,
+              3173.53,
+              3204.77
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 1998.28,
+            "stdev": 41.17,
+            "raw": [
+              1992.24,
+              1994.57,
+              2088.38,
+              1998.28,
+              2035.14
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 42.7,
+            "stdev": 23.98,
+            "raw": [
+              27.84,
+              42.7,
+              83.59,
+              22.5,
+              47.33
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 9,
+            "stdev": 3.08,
+            "raw": [
+              5,
+              12,
+              7,
+              9,
+              12
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 3044,
+            "stdev": 15.35,
+            "raw": [
+              3031,
+              3044,
+              3059,
+              3026,
+              3059
+            ],
+            "n": 5
+          }
+        }
+      },
+      "/listings": {
+        "lcp": 2613.58,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 1491.69,
+        "tbt": 25.21,
+        "ttfb": 5,
+        "si": 2472,
+        "performance_score": 96.0,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 2613.58,
+            "stdev": 130.86,
+            "raw": [
+              2627.99,
+              2653.08,
+              2572.99,
+              2331.59,
+              2613.58
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 1491.69,
+            "stdev": 36.12,
+            "raw": [
+              1485.35,
+              1491.69,
+              1500.81,
+              1417.94,
+              1507.77
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 25.21,
+            "stdev": 12.8,
+            "raw": [
+              25.21,
+              43.34,
+              46.49,
+              22.36,
+              18.54
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 5,
+            "stdev": 4.62,
+            "raw": [
+              14,
+              5,
+              3,
+              8,
+              3
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 2472,
+            "stdev": 119.33,
+            "raw": [
+              2471,
+              2486,
+              2472,
+              2210,
+              2477
+            ],
+            "n": 5
+          }
+        }
+      },
+      "/listings/new": {
+        "lcp": 1505.53,
+        "inp": null,
+        "cls": 0.0,
+        "fcp": 1505.53,
+        "tbt": 27.8,
+        "ttfb": 3,
+        "si": 1572,
+        "performance_score": 100,
+        "valid_runs": 5,
+        "_raw": {
+          "lcp": {
+            "median": 1505.53,
+            "stdev": 7.19,
+            "raw": [
+              1493.31,
+              1497.46,
+              1505.99,
+              1511.22,
+              1505.53
+            ],
+            "n": 5
+          },
+          "inp": {
+            "median": null,
+            "stdev": null,
+            "raw": [],
+            "n": 0
+          },
+          "cls": {
+            "median": 0.0,
+            "stdev": 0.0,
+            "raw": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "n": 5
+          },
+          "fcp": {
+            "median": 1505.53,
+            "stdev": 7.19,
+            "raw": [
+              1493.31,
+              1497.46,
+              1505.99,
+              1511.22,
+              1505.53
+            ],
+            "n": 5
+          },
+          "tbt": {
+            "median": 27.8,
+            "stdev": 24.73,
+            "raw": [
+              23.74,
+              27.8,
+              22.19,
+              57.72,
+              77.67
+            ],
+            "n": 5
+          },
+          "ttfb": {
+            "median": 3,
+            "stdev": 0.84,
+            "raw": [
+              3,
+              4,
+              2,
+              3,
+              4
+            ],
+            "n": 5
+          },
+          "si": {
+            "median": 1572,
+            "stdev": 5.61,
+            "raw": [
+              1560,
+              1567,
+              1572,
+              1573,
+              1573
+            ],
+            "n": 5
+          }
+        }
+      }
+    },
+    "lighthouse_version": "13.3.0",
+    "throttling": {
+      "method": "devtools",
+      "rtt_ms": 150,
+      "throughput_kbps": 1638.4,
+      "cpu_slowdown": 4,
+      "form_factor": "mobile"
+    },
+    "protocol": {
+      "n_runs": 5,
+      "warmup_runs": 1,
+      "min_valid_runs": 3,
+      "aggregation": "median"
+    },
+    "chrome_path": "/usr/bin/chromium",
+    "total_valid_pages": 3
+  },
+  "steps_taken": [
+    "\n[/] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/: LCP=3197.93ms  FCP=1998.28ms  TTFB=9ms  TBT=42.7ms  CLS=0.0  Score=91.0",
+    "\n[/listings] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/listings: LCP=2613.58ms  FCP=1491.69ms  TTFB=5ms  TBT=25.21ms  CLS=0.0  Score=96.0",
+    "\n[/listings/new] Warmup run (discarded)...",
+    "  Run 1/5...",
+    "  Run 2/5...",
+    "  Run 3/5...",
+    "  Run 4/5...",
+    "  Run 5/5...",
+    "  Valid runs: 5/5",
+    "/listings/new: LCP=1505.53ms  FCP=1505.53ms  TTFB=3ms  TBT=27.8ms  CLS=0.0  Score=100"
+  ],
+  "manual_commands": [],
+  "raw_output": "\n[/] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/: LCP=3197.93ms  FCP=1998.28ms  TTFB=9ms  TBT=42.7ms  CLS=0.0  Score=91.0\n\n[/listings] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings: LCP=2613.58ms  FCP=1491.69ms  TTFB=5ms  TBT=25.21ms  CLS=0.0  Score=96.0\n\n[/listings/new] Warmup run (discarded)...\n  Run 1/5...\n  Run 2/5...\n  Run 3/5...\n  Run 4/5...\n  Run 5/5...\n  Valid runs: 5/5\n/listings/new: LCP=1505.53ms  FCP=1505.53ms  TTFB=3ms  TBT=27.8ms  CLS=0.0  Score=100",
+  "error": null,
+  "extra": {}
+}

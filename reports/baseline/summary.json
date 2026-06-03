@@ -1,0 +1,24 @@
+{
+  "variant": "baseline",
+  "target": "http://app:3000",
+  "mode": "auto",
+  "total_scenarios": 1,
+  "exploited": 0,
+  "by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "none": 1
+  },
+  "scenarios": [
+    {
+      "id": "P01",
+      "name": "Core Web Vitals",
+      "exploited": false,
+      "severity": "none",
+      "duration": 406.31578040122986,
+      "has_manual_commands": false
+    }
+  ]
+}

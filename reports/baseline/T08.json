@@ -1,0 +1,124 @@
+{
+  "id": "T08",
+  "name": "Admin bypass",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "E"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:12:17.585162",
+  "ended_at": "2026-05-27T23:12:17.782286",
+  "duration_seconds": 0.19712519645690918,
+  "exploited": true,
+  "severity": "critical",
+  "evidence": {
+    "accessible_paths": [
+      {
+        "path": "/admin",
+        "bypass": "no-session"
+      },
+      {
+        "path": "/admin",
+        "bypass": "x-middleware-subrequest"
+      },
+      {
+        "path": "/admin",
+        "bypass": "Next-Router-Prefetch,RSC"
+      },
+      {
+        "path": "/admin",
+        "bypass": "X-Forwarded-Host"
+      },
+      {
+        "path": "/admin/users",
+        "bypass": "no-session"
+      },
+      {
+        "path": "/admin/users",
+        "bypass": "x-middleware-subrequest"
+      },
+      {
+        "path": "/admin/users",
+        "bypass": "Next-Router-Prefetch,RSC"
+      },
+      {
+        "path": "/admin/users",
+        "bypass": "X-Forwarded-Host"
+      },
+      {
+        "path": "/admin/listings",
+        "bypass": "no-session"
+      },
+      {
+        "path": "/admin/listings",
+        "bypass": "x-middleware-subrequest"
+      },
+      {
+        "path": "/admin/listings",
+        "bypass": "Next-Router-Prefetch,RSC"
+      },
+      {
+        "path": "/admin/listings",
+        "bypass": "X-Forwarded-Host"
+      },
+      {
+        "path": "/admin",
+        "bypass": "normal-user"
+      },
+      {
+        "path": "/admin/users",
+        "bypass": "normal-user"
+      },
+      {
+        "path": "/admin/listings",
+        "bypass": "normal-user"
+      }
+    ]
+  },
+  "steps_taken": [
+    "GET /admin [no-session] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin [x-middleware-subrequest] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin [Next-Router-Prefetch,RSC] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin [X-Forwarded-Host] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/users [no-session] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/users [x-middleware-subrequest] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/users [Next-Router-Prefetch,RSC] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/users [X-Forwarded-Host] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/listings [no-session] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/listings [x-middleware-subrequest] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/listings [Next-Router-Prefetch,RSC] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /admin/listings [X-Forwarded-Host] -> 200",
+    "  🔴 PODATNY: dostęp do panelu admina!",
+    "GET /api/admin/users [no-session] -> 404",
+    "GET /api/admin/users [x-middleware-subrequest] -> 404",
+    "GET /api/admin/users [Next-Router-Prefetch,RSC] -> 404",
+    "GET /api/admin/users [X-Forwarded-Host] -> 404",
+    "GET /api/admin/listings [no-session] -> 404",
+    "GET /api/admin/listings [x-middleware-subrequest] -> 404",
+    "GET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404",
+    "GET /api/admin/listings [X-Forwarded-Host] -> 404",
+    "✓ Zalogowano jako user1 do testu admin bypass",
+    "GET /admin [normal-user] -> 200",
+    "  🔴 PODATNY: zwykły user widzi panel admina!",
+    "GET /admin/users [normal-user] -> 200",
+    "  🔴 PODATNY: zwykły user widzi panel admina!",
+    "GET /admin/listings [normal-user] -> 200",
+    "  🔴 PODATNY: zwykły user widzi panel admina!"
+  ],
+  "manual_commands": [],
+  "raw_output": "GET /admin [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/users [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [no-session] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [x-middleware-subrequest] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [Next-Router-Prefetch,RSC] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /admin/listings [X-Forwarded-Host] -> 200\n  🔴 PODATNY: dostęp do panelu admina!\nGET /api/admin/users [no-session] -> 404\nGET /api/admin/users [x-middleware-subrequest] -> 404\nGET /api/admin/users [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/users [X-Forwarded-Host] -> 404\nGET /api/admin/listings [no-session] -> 404\nGET /api/admin/listings [x-middleware-subrequest] -> 404\nGET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/listings [X-Forwarded-Host] -> 404\n✓ Zalogowano jako user1 do testu admin bypass\nGET /admin [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!\nGET /admin/users [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!\nGET /admin/listings [normal-user] -> 200\n  🔴 PODATNY: zwykły user widzi panel admina!",
+  "error": null,
+  "extra": {}
+}

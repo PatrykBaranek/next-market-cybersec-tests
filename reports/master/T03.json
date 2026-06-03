@@ -1,0 +1,25 @@
+{
+  "id": "T03",
+  "name": "CSRF na Route Handler",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "S",
+    "T"
+  ],
+  "variant": "master",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:19:45.820832",
+  "ended_at": "2026-05-27T23:19:46.121252",
+  "duration_seconds": 0.30042481422424316,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {},
+  "steps_taken": [
+    "✓ Zalogowano jako user1",
+    "Wariant master: /api/contact nie istnieje (to Server Action)"
+  ],
+  "manual_commands": [],
+  "raw_output": "✓ Zalogowano jako user1\nWariant master: /api/contact nie istnieje (to Server Action)",
+  "error": null,
+  "extra": {}
+}

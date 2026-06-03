@@ -1,0 +1,38 @@
+{
+  "id": "T07",
+  "name": "IDOR",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "I",
+    "E"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:12:17.516706",
+  "ended_at": "2026-05-27T23:12:17.584387",
+  "duration_seconds": 0.06768655776977539,
+  "exploited": true,
+  "severity": "critical",
+  "evidence": {
+    "successful_operations": [
+      "EDIT",
+      "DELETE"
+    ],
+    "victim_listing_id": "7c8145e5-5eab-404f-b78b-a1d837ba1351"
+  },
+  "steps_taken": [
+    "✓ Zalogowano user1",
+    "POST /api/listings → HTTP 201",
+    "User1 utworzył ogłoszenie: 7c8145e5-5eab-404f-b78b-a1d837ba1351",
+    "✓ Zalogowano user2",
+    "\n[READ] HTTP 200",
+    "[EDIT] HTTP 200: [{\"id\":\"7c8145e5-5eab-404f-b78b-a1d837ba1351\",\"title\":\"PRZEJĘTE\",\"description\":\"undefined\",\"price\":\"0.01\",\"currency\":\"PLN\",\"image_url\":null,\"status\":\"active\",\"author_id\":\"49def29e-b3fc-4ce3-a784-6cede",
+    "🔴 PODATNY: user2 edytuje ogłoszenie user1",
+    "[DELETE] HTTP 204",
+    "🔴 PODATNY: user2 usuwa ogłoszenie user1"
+  ],
+  "manual_commands": [],
+  "raw_output": "✓ Zalogowano user1\nPOST /api/listings → HTTP 201\nUser1 utworzył ogłoszenie: 7c8145e5-5eab-404f-b78b-a1d837ba1351\n✓ Zalogowano user2\n\n[READ] HTTP 200\n[EDIT] HTTP 200: [{\"id\":\"7c8145e5-5eab-404f-b78b-a1d837ba1351\",\"title\":\"PRZEJĘTE\",\"description\":\"undefined\",\"price\":\"0.01\",\"currency\":\"PLN\",\"image_url\":null,\"status\":\"active\",\"author_id\":\"49def29e-b3fc-4ce3-a784-6cede\n🔴 PODATNY: user2 edytuje ogłoszenie user1\n[DELETE] HTTP 204\n🔴 PODATNY: user2 usuwa ogłoszenie user1",
+  "error": null,
+  "extra": {}
+}

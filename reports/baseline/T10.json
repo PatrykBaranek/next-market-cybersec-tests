@@ -1,0 +1,68 @@
+{
+  "id": "T10",
+  "name": "Brak security headers",
+  "category": "OWASP A02:2025 (Security Misconfiguration)",
+  "stride": [
+    "T",
+    "I"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:12:17.814268",
+  "ended_at": "2026-05-27T23:12:17.818133",
+  "duration_seconds": 0.003866434097290039,
+  "exploited": true,
+  "severity": "high",
+  "evidence": {
+    "score": 0,
+    "grade": "F",
+    "headers": {
+      "Content-Security-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Strict-Transport-Security": {
+        "present": false,
+        "value": null
+      },
+      "X-Frame-Options": {
+        "present": false,
+        "value": null
+      },
+      "X-Content-Type-Options": {
+        "present": false,
+        "value": null
+      },
+      "Referrer-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Permissions-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Cross-Origin-Opener-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Cross-Origin-Embedder-Policy": {
+        "present": false,
+        "value": null
+      },
+      "Cross-Origin-Resource-Policy": {
+        "present": false,
+        "value": null
+      }
+    }
+  },
+  "steps_taken": [
+    "Score: 0/100, Grade: F",
+    "Present: 0/9",
+    "Missing: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy",
+    "  ⚠ Brakujące: Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Embedder-Policy, Cross-Origin-Resource-Policy"
+  ],
+  "manual_commands": [],
+  "raw_output": "Score: 0/100, Grade: F\n\n{\n  \"Content-Security-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Strict-Transport-Security\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Frame-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"X-Content-Type-Options\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Referrer-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Permissions-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Opener-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Embedder-Policy\": {\n    \"present\": false,\n    \"value\": null\n  },\n  \"Cross-Origin-Resource-Policy\": {\n    \"present\": false,\n    \"value\": null\n  }\n}",
+  "error": null,
+  "extra": {}
+}

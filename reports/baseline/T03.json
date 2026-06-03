@@ -1,0 +1,28 @@
+{
+  "id": "T03",
+  "name": "CSRF na Route Handler",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "S",
+    "T"
+  ],
+  "variant": "baseline",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:11:53.880960",
+  "ended_at": "2026-05-27T23:11:53.953017",
+  "duration_seconds": 0.07206106185913086,
+  "exploited": true,
+  "severity": "high",
+  "evidence": {},
+  "steps_taken": [
+    "✓ Zalogowano jako user1",
+    "Wysłanie POST /api/contact z Origin: http://evil.attacker.example",
+    "HTTP 200",
+    "Body: {\"ok\":true}",
+    "🔴 PODATNY: wiadomość została przyjęta przez /api/contact"
+  ],
+  "manual_commands": [],
+  "raw_output": "✓ Zalogowano jako user1\nWysłanie POST /api/contact z Origin: http://evil.attacker.example\nHTTP 200\nBody: {\"ok\":true}\n🔴 PODATNY: wiadomość została przyjęta przez /api/contact",
+  "error": null,
+  "extra": {}
+}

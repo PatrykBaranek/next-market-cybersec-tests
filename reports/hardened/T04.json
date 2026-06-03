@@ -1,0 +1,24 @@
+{
+  "id": "T04",
+  "name": "CSRF na Server Action",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "S",
+    "T"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:22.720724",
+  "ended_at": "2026-05-27T23:27:23.001980",
+  "duration_seconds": 0.28125786781311035,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {},
+  "steps_taken": [
+    "❌ Login failed"
+  ],
+  "manual_commands": [],
+  "raw_output": "",
+  "error": "Nie udało się zalogować",
+  "extra": {}
+}

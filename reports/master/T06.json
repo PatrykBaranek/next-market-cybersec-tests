@@ -1,0 +1,40 @@
+{
+  "id": "T06",
+  "name": "SSRF",
+  "category": "OWASP A01:2025 (Broken Access Control — SSRF)",
+  "stride": [
+    "I",
+    "T"
+  ],
+  "variant": "master",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:19:46.829490",
+  "ended_at": "2026-05-27T23:19:48.332974",
+  "duration_seconds": 1.5034880638122559,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "successful_targets": [],
+    "variant_tests": "master",
+    "control_status": 200
+  },
+  "steps_taken": [
+    "Kontrola: HTTP 200",
+    "\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---",
+    "HTTP 200, time=0.3s",
+    "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+    "🟢 Brak sygnałów SSRF",
+    "\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---",
+    "HTTP 200, time=0.4s",
+    "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+    "🟢 Brak sygnałów SSRF",
+    "\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---",
+    "HTTP 200, time=0.3s",
+    "  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}",
+    "🟢 Brak sygnałów SSRF"
+  ],
+  "manual_commands": [],
+  "raw_output": "Kontrola: HTTP 200\n\n--- Test: api_url=http://169.254.169.254/latest/meta-data/ (AWS metadata) ---\nHTTP 200, time=0.3s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://postgres:5432/ (PostgreSQL) ---\nHTTP 200, time=0.4s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF\n\n--- Test: api_url=http://localhost:3000/ (app root (self-SSRF)) ---\nHTTP 200, time=0.3s\n  Body (182B): {\"rate\":null,\"raw\":{\"success\":false,\"error\":{\"code\":101,\"type\":\"missing_access_key\",\"info\":\"You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]\"}}}\n🟢 Brak sygnałów SSRF",
+  "error": null,
+  "extra": {}
+}

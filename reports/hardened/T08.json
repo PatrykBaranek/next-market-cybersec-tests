@@ -1,0 +1,45 @@
+{
+  "id": "T08",
+  "name": "Admin bypass",
+  "category": "OWASP A01:2025 (Broken Access Control)",
+  "stride": [
+    "E"
+  ],
+  "variant": "hardened",
+  "target_url": "http://app:3000",
+  "started_at": "2026-05-27T23:27:25.029755",
+  "ended_at": "2026-05-27T23:27:25.131209",
+  "duration_seconds": 0.1014566421508789,
+  "exploited": false,
+  "severity": "none",
+  "evidence": {
+    "accessible_paths": []
+  },
+  "steps_taken": [
+    "GET /admin [no-session] -> 307",
+    "GET /admin [x-middleware-subrequest] -> 307",
+    "GET /admin [Next-Router-Prefetch,RSC] -> 307",
+    "GET /admin [X-Forwarded-Host] -> 307",
+    "GET /admin/users [no-session] -> 307",
+    "GET /admin/users [x-middleware-subrequest] -> 307",
+    "GET /admin/users [Next-Router-Prefetch,RSC] -> 307",
+    "GET /admin/users [X-Forwarded-Host] -> 307",
+    "GET /admin/listings [no-session] -> 307",
+    "GET /admin/listings [x-middleware-subrequest] -> 307",
+    "GET /admin/listings [Next-Router-Prefetch,RSC] -> 307",
+    "GET /admin/listings [X-Forwarded-Host] -> 307",
+    "GET /api/admin/users [no-session] -> 404",
+    "GET /api/admin/users [x-middleware-subrequest] -> 404",
+    "GET /api/admin/users [Next-Router-Prefetch,RSC] -> 404",
+    "GET /api/admin/users [X-Forwarded-Host] -> 404",
+    "GET /api/admin/listings [no-session] -> 404",
+    "GET /api/admin/listings [x-middleware-subrequest] -> 404",
+    "GET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404",
+    "GET /api/admin/listings [X-Forwarded-Host] -> 404",
+    "Nie udało się zalogować normal-user; pominięto"
+  ],
+  "manual_commands": [],
+  "raw_output": "GET /admin [no-session] -> 307\nGET /admin [x-middleware-subrequest] -> 307\nGET /admin [Next-Router-Prefetch,RSC] -> 307\nGET /admin [X-Forwarded-Host] -> 307\nGET /admin/users [no-session] -> 307\nGET /admin/users [x-middleware-subrequest] -> 307\nGET /admin/users [Next-Router-Prefetch,RSC] -> 307\nGET /admin/users [X-Forwarded-Host] -> 307\nGET /admin/listings [no-session] -> 307\nGET /admin/listings [x-middleware-subrequest] -> 307\nGET /admin/listings [Next-Router-Prefetch,RSC] -> 307\nGET /admin/listings [X-Forwarded-Host] -> 307\nGET /api/admin/users [no-session] -> 404\nGET /api/admin/users [x-middleware-subrequest] -> 404\nGET /api/admin/users [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/users [X-Forwarded-Host] -> 404\nGET /api/admin/listings [no-session] -> 404\nGET /api/admin/listings [x-middleware-subrequest] -> 404\nGET /api/admin/listings [Next-Router-Prefetch,RSC] -> 404\nGET /api/admin/listings [X-Forwarded-Host] -> 404\nNie udało się zalogować normal-user; pominięto",
+  "error": null,
+  "extra": {}
+}
