@@ -1,0 +1,448 @@
+{
+  "generated": "2026-06-04",
+  "tool": "osv-scanner 2.3.8",
+  "note": "scan source --lockfile=pnpm-lock.yaml per wariant",
+  "variants": {
+    "baseline": {
+      "buckets": {
+        "critical": 2,
+        "high": 10,
+        "medium": 17,
+        "low": 4
+      },
+      "total": 33,
+      "packages": [
+        {
+          "pkg": "@eslint/plugin-kit@0.2.8",
+          "cvss": "2.3",
+          "ids": [
+            "GHSA-xffm-g5w8-qvg7"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "brace-expansion@5.0.5",
+          "cvss": "6.5",
+          "ids": [
+            "GHSA-jxxr-4gwj-5jf2"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "drizzle-orm@0.36.4",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-gpj5-g38j-94v9"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "esbuild@0.18.20",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.19.12",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.23.1",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-267c-6grr-h53f"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-26hh-7cqf-hhc6"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-36qx-fr4f-26g5"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "3.7",
+          "ids": [
+            "GHSA-3g8h-86w9-wvmq"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "2.3",
+          "ids": [
+            "GHSA-3h52-269p-cp9r"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "6.9",
+          "ids": [
+            "GHSA-3x4c-7xq6-9pq8"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "6.5",
+          "ids": [
+            "GHSA-4342-x723-ch2f"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-8h8q-6873-q5fj"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "5.9",
+          "ids": [
+            "GHSA-9g9p-9gw9-jx7f"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "10.0",
+          "ids": [
+            "GHSA-9qr9-h5gf-34mp"
+          ],
+          "sev": "critical"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "8.6",
+          "ids": [
+            "GHSA-c4j6-fc7j-m34r"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "9.1",
+          "ids": [
+            "GHSA-f82v-jwr5-mffw"
+          ],
+          "sev": "critical"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "4.7",
+          "ids": [
+            "GHSA-ffhc-5mcf-pf4q"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "6.2",
+          "ids": [
+            "GHSA-g5qg-72qw-gw5v"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "6.3",
+          "ids": [
+            "GHSA-ggv3-7p47-pfv8"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-gx5p-jg67-6x7h"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-h25m-26qc-wcjf"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "5.9",
+          "ids": [
+            "GHSA-h64f-5h5j-jqjh"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-mg66-mrh9-m8jx"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-mwv6-3258-q52c"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-q4gf-8mx6-v5v3"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "3.7",
+          "ids": [
+            "GHSA-vfv6-92ff-j949"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-w37m-7fhw-fmv9"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "5.4",
+          "ids": [
+            "GHSA-wfc6-r584-vfw7"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next@15.2.0",
+          "cvss": "4.3",
+          "ids": [
+            "GHSA-xv57-4mr9-wg8v"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.31",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.49",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        }
+      ]
+    },
+    "master": {
+      "buckets": {
+        "critical": 0,
+        "high": 1,
+        "medium": 7,
+        "low": 1
+      },
+      "total": 9,
+      "packages": [
+        {
+          "pkg": "@eslint/plugin-kit@0.2.8",
+          "cvss": "2.3",
+          "ids": [
+            "GHSA-xffm-g5w8-qvg7"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "brace-expansion@5.0.5",
+          "cvss": "6.5",
+          "ids": [
+            "GHSA-jxxr-4gwj-5jf2"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "drizzle-orm@0.36.4",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-gpj5-g38j-94v9"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "esbuild@0.18.20",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.19.12",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.23.1",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next-auth@5.0.0-beta.25",
+          "cvss": "6.9",
+          "ids": [
+            "GHSA-5jpx-9hw9-2fx4"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.31",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.49",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        }
+      ]
+    },
+    "hardened": {
+      "buckets": {
+        "critical": 0,
+        "high": 1,
+        "medium": 7,
+        "low": 1
+      },
+      "total": 9,
+      "packages": [
+        {
+          "pkg": "@eslint/plugin-kit@0.2.8",
+          "cvss": "2.3",
+          "ids": [
+            "GHSA-xffm-g5w8-qvg7"
+          ],
+          "sev": "low"
+        },
+        {
+          "pkg": "brace-expansion@5.0.5",
+          "cvss": "6.5",
+          "ids": [
+            "GHSA-jxxr-4gwj-5jf2"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "drizzle-orm@0.36.4",
+          "cvss": "7.5",
+          "ids": [
+            "GHSA-gpj5-g38j-94v9"
+          ],
+          "sev": "high"
+        },
+        {
+          "pkg": "esbuild@0.18.20",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.19.12",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "esbuild@0.23.1",
+          "cvss": "5.3",
+          "ids": [
+            "GHSA-67mh-4wv8-2f99"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "next-auth@5.0.0-beta.25",
+          "cvss": "6.9",
+          "ids": [
+            "GHSA-5jpx-9hw9-2fx4"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.31",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        },
+        {
+          "pkg": "postcss@8.4.49",
+          "cvss": "6.1",
+          "ids": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "sev": "medium"
+        }
+      ]
+    }
+  }
+}
